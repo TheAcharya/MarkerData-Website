@@ -8,6 +8,7 @@ title: " - Marker Data for Final Cut Pro"
 branding:
   title: Marker Data
   logo: static/logo.png
+  baseColor: "#707cf7"
 
 favicon: static/favicon.ico
 
