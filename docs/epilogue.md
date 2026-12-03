@@ -1,7 +1,6 @@
 ---
-label: Epilogue
-icon: rocket
-order: -97
+title: "Epilogue"
+icon: octicons/rocket-24
 ---
 
 # Epilogue
@@ -9,6 +8,9 @@ order: -97
 ## <a href="https://www.youtube.com/watch?v=FwdvVuK7a88" target="_blank">Where We're Going</a>
 
 ![Cooper and TARS embarks on a new journey.](assets/interstellar_02.gif)
+/// caption
+Cooper and TARS embarks on a new journey.
+///
 
 Filmmaking, often hailed as the seventh art, is undeniably an expensive endeavour. It is a multifaceted craft that intricately weaves together technical prowess and creative ingenuity, making it one of the most involved and demanding industries in the world. From pre-production planning to post-production editing, the entire filmmaking process requires a harmonious marriage of various skills, resources, and substantial financial investments.
 

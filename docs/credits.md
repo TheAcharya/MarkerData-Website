@@ -1,8 +1,8 @@
 ---
-label: Credits
-icon: people
-order: -100
+title: "Credits"
+icon: octicons/people-24
 ---
+
 # Credits
 
 Original Idea, Application Direction and Workflow Architecture by [Vigneswaran Rajkumar](https://vigneswaranrajkumar.com/)
@@ -25,10 +25,10 @@ Maintained by [Arjun Prakash](https://github.com/arjunprakash027) ([1.0.0 ...](h
 Icon Design by [Bor Jen Goh](https://www.artstation.com/borjengoh)
 
 ### Additional Credits
-Marker Data also utilises other [open-source projects and libraries](additional-credits.md).
+Marker Data also utilises other [open-source projects and libraries](/additional-credits/).
 
 ### Special Thanks
 I extend my sincere appreciation to [Chris Hocking](https://github.com/latenitefilms) for the invaluable insights and inspirations provided, as well as to the entirety of the Final Cut Pro and Open-Source Community.
 
 ### Disclaimers
-General information on disclaimers can be found [here](disclaimers.md).
+General information on disclaimers can be found [here](/disclaimers/).

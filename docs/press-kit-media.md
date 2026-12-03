@@ -1,16 +1,15 @@
 ---
-label: Press Kit & Media
-icon: megaphone
-order: -96
+title: "Press Kit & Media"
+icon: octicons/megaphone-24
 ---
 
 # Press Kit & Media
 
 We would greatly appreciate your support in sharing and promoting **Marker Data**!
 
-[!file icon="file" text="Press Release - 11th July 2024"](https://github.com/TheAcharya/MarkerData-Website/blob/main/press%20kit/Marker%20Data%20-%20Press%20Release-2024-07-11.pdf)
+[:octicons-file-24: Press Release - 11th July 2024](https://github.com/TheAcharya/MarkerData-Website/blob/main/press%20kit/Marker%20Data%20-%20Press%20Release-2024-07-11.pdf){ .md-button .md-button--primary target="_blank" }
 
-[!file icon="file-zip" text="Press Kit - 11th July 2024"](https://github.com/TheAcharya/MarkerData-Website/raw/main/press%20kit/press-kit-2024-07-11.zip)
+[:octicons-file-zip-24: Press Kit - 11th July 2024](https://github.com/TheAcharya/MarkerData-Website/raw/main/press%20kit/press-kit-2024-07-11.zip){ .md-button .md-button--primary target="_blank" }
 
 Feel free to reach out directly [here](https://tech.theacharya.co).
 
@@ -26,48 +25,35 @@ Feel free to reach out directly [here](https://tech.theacharya.co).
 
 ## What Users Say
 
-<style>
-	.quote {
-		text-align: left;
-		color: #FFFFFF;
-		border-radius: 10px;
-		background-color: #000000;
-		border: 2px solid #000000;
-		padding-top: 20px;
-		padding-left: 20px;
-		padding-right: 20px;
-		margin-bottom: 20px;
-	}
-</style>
-:::quote
-***“Marker Data is probably one of the best looking and most powerful FCPX related tools out there, period!”***<br />
+!!! quote
 
-**[Chris Hocking](https://x.com/chrisatlatenite)** <font size="2">- _Director & Co-Founder of LateNite Films_</font>
-:::
+    *“Marker Data is probably one of the best looking and most powerful FCPX related tools out there, period!”*
 
-:::quote
-***“A thoughtfully built and powerful tool for interfacing between Final Cut Pro and  just about any database.”***<br />
+    **[Chris Hocking](https://x.com/chrisatlatenite)** — *Director & Co-Founder of LateNite Films*
 
-**[Josh Beal](https://www.jkbedit.com)** <font size="2">- _Editor_</font>
-:::
+!!! quote
 
-:::quote
-***“Using Marker Data feels intuitive and effortless, making it an invaluable tool that enhances my VFX workflow on high-end productions.”***<br />
+    *“A thoughtfully built and powerful tool for interfacing between Final Cut Pro and  just about any database.”*
 
-**[Sam Pluemacher](https://www.imdb.com/name/nm10223233/)** <font size="2">- _Assistant Editor on Netflix's [Blood Red Sky](https://www.imdb.com/title/tt6402468/), [Blood & Gold](https://www.imdb.com/title/tt18073328/) & [Sixty Minutes](https://www.imdb.com/title/tt29538571/)_</font>
-:::
+    **[Josh Beal](https://www.jkbedit.com)** — *Editor*
 
-:::quote
-***“Marker Data is the easiest way to extract notes, chapter timing data and reference images from a Final Cut Pro timeline.”***<br />
+!!! quote
 
-**[Iain Anderson](https://iain-anderson.com/)** <font size="2">- _Author of Final Cut Pro Efficient Editing_</font>
-:::
+    *“Using Marker Data feels intuitive and effortless, making it an invaluable tool that enhances my VFX workflow on high-end productions.”*
 
-:::quote
-***“Final Cut Pro marker metadata mastery!”***<br />
+    **[Sam Pluemacher](https://www.imdb.com/name/nm10223233/)** — *Assistant Editor on Netflix's [Blood Red Sky](https://www.imdb.com/title/tt6402468/), [Blood & Gold](https://www.imdb.com/title/tt18073328/) & [Sixty Minutes](https://www.imdb.com/title/tt29538571/)*
 
-**[Alex ‘4D’ Gollner](https://x.com/Alex4D)** <font size="2">- _Editor & Associate Governor of British Film Editors_</font>
-:::
+!!! quote
+
+    *“Marker Data is the easiest way to extract notes, chapter timing data and reference images from a Final Cut Pro timeline.”*
+
+    **[Iain Anderson](https://iain-anderson.com/)** — *Author of Final Cut Pro Efficient Editing*
+
+!!! quote
+
+    *“Final Cut Pro marker metadata mastery!”*
+
+    **[Alex ‘4D’ Gollner](https://x.com/Alex4D)** — *Editor & Associate Governor of British Film Editors*
 
 ## Trivia
 

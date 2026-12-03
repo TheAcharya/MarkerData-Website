@@ -1,8 +1,8 @@
 ---
-label: FAQ
-icon: question
-order: -94
+title: "FAQ"
+icon: octicons/question-24
 ---
+
 # Frequently Asked Questions
 
 ## What kind of timelines are supported in Marker Data?
@@ -18,12 +18,21 @@ Extraction through the [Share Destination](/user-guide/share-destination) encomp
 In instances where Markers coincide, **Marker Data** will adeptly rectify any conflicts arising from overlapping Marker ID such as Timecode, Name, or Notes.
 
 ![Marker Collision](assets/fcp_marker_collision_01.png)
+/// caption
+Marker Collision
+///
 
 **Marker Data** will create unique Marker IDs through an automated process of appending a numerical suffix to both the Marker ID and the Image Filename.
 
 ![Unique Marker ID](assets/fcp_marker_collision_02.png)
+/// caption
+Unique Marker ID
+///
 
 ![Unique Image Filename](assets/fcp_marker_collision_03.png)
+/// caption
+Unique Image Filename
+///
 
 ## What happens when Markers are situated within a Nested Compound, Multicam and synchronised clips?
 
@@ -34,6 +43,9 @@ Should you wish to extract markers from within a Compound Clip, a straightforwar
 ## What behavioural logic arise in the event when Markers are intentionally obscured by trimmed clips?
 
 ![Obscured Markers](assets/fcp-obscured-markers.gif)
+/// caption
+Obscured Markers
+///
 
 Employing a WYSIWYG methodology, Marker Data adopts an automated process wherein markers obscured within the timeline due to trimmed clips are inherently excluded.
 
@@ -135,6 +147,9 @@ While integrating iCloud Sync for **Marker Data**’s Configuration and Database
 Users can, however, manually back up their Configuration and Database Profiles to a preferred location as needed. For those requiring a more robust synchronisation solution, we recommend [PostSync](https://chrisroyfilms.com/postsync/), which fully supports **Marker Data**’s Configuration and Database Profiles.
 
 ![PostSync](assets/postsync.png)
+/// caption
+PostSync
+///
 
 ## Is Marker Data safe to use even though it's not sandboxed?
 

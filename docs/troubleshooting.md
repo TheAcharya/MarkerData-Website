@@ -1,8 +1,8 @@
 ---
-label: Troubleshooting
-icon: tools
-order: -95
+title: "Troubleshooting"
+icon: octicons/tools-24
 ---
+
 # Troubleshooting
 
 Below, you will find a comprehensive list of common issues users may encounter, accompanied by solutions to resolve them.
@@ -18,9 +18,8 @@ This opens the Logs folder in Finder. Depending on the operation you were perfor
 - `csv2notion-neo_log.txt` — Notion upload activity
 - `airlift_log.txt` — Airtable and Dropbox upload activity
 
-!!!info Info
-These files may include project, folder, or database names from your machine. Share them only if you are comfortable doing so when requesting support.
-!!!
+!!! info "Info"
+    These files may include project, folder, or database names from your machine. Share them only if you are comfortable doing so when requesting support.
 
 ## macOS will not open Marker Data / Gatekeeper warning
 
@@ -34,9 +33,8 @@ For further information on distribution and security, please refer to the [FAQ](
 
 **Marker Data** cannot extract until a valid export destination has been selected.
 
-!!!info Info
-It is important to create your first [Configuration](/user-guide/configurations) with a valid `Export Folder` before exporting. Select a destination under `General` Settings, then press `⌘` `S` to `Update Active Configuration`.
-!!!
+!!! info "Info"
+    It is important to create your first [Configuration](/user-guide/configurations) with a valid `Export Folder` before exporting. Select a destination under `General` Settings, then press `⌘` `S` to `Update Active Configuration`.
 
 You will see this when:
 
@@ -73,9 +71,8 @@ If **Marker Data**'s Share Destinations do not appear in Final Cut Pro:
 
 When you first send a timeline via `Marker Data Source` or `Marker Data H.264`, macOS may ask you to allow automation access so that Final Cut Pro may interact with **Marker Data**. This permission must be granted for the Share Destination integration to function properly.
 
-!!!info Info
-Users who have both Final Cut Pro (Lifetime / Perpetual) and Final Cut Pro Creator Studio installed simultaneously may encounter conflicts during Share Destination installation. It is strongly recommended that only a single version of Final Cut Pro be maintained on the system at any one time. See the [FAQ](/faq/#does-marker-data-work-with-final-cut-pro-creator-studio).
-!!!
+!!! info "Info"
+    Users who have both Final Cut Pro (Lifetime / Perpetual) and Final Cut Pro Creator Studio installed simultaneously may encounter conflicts during Share Destination installation. It is strongly recommended that only a single version of Final Cut Pro be maintained on the system at any one time. See the [FAQ](/faq/#does-marker-data-work-with-final-cut-pro-creator-studio).
 
 For installation steps, please refer to the [Share Destination](/user-guide/share-destination) documentation.
 
@@ -120,7 +117,7 @@ Review the most recent entries in `csv2notion-neo_log.txt` or `airlift_log.txt` 
 
 ## Drag and drop from Final Cut Pro does not start an extraction
 
-Set a valid [Export Folder](#empty-or-invalid-export-destination--export-folder-shows-please-select-or-missing-folder) first. Prefer dropping onto the [Extract](/user-guide/extract) panel rather than solely onto the Dock icon — timeline drops onto the Dock are often pasteboard-only and may not deliver a usable file path.
+Set a valid [Export Folder](#empty-or-invalid-export-destination-export-folder-shows-please-select-or-missing-folder) first. Prefer dropping onto the [Extract](/user-guide/extract) panel rather than solely onto the Dock icon — timeline drops onto the Dock are often pasteboard-only and may not deliver a usable file path.
 
 You may also:
 
@@ -308,9 +305,8 @@ Enable `Show Progress on Dock Icon` under General → Notifications. Progress ap
 
 Use Clean Cache if temporary files have accumulated after many Final Cut Pro drops, Workflow Extension handoffs, or Share Destination exports. It does **not** delete preferences, Configurations, Database Profiles, Logs, or your Export Destination.
 
-!!!info Info
-Cache files may be named like `FCP Drop-…` or `WorkflowExtensionExport.fcpxml`. Your extract folders under Export Destination still use the project or timeline name — not the temporary cache filename.
-!!!
+!!! info "Info"
+    Cache files may be named like `FCP Drop-…` or `WorkflowExtensionExport.fcpxml`. Your extract folders under Export Destination still use the project or timeline name — not the temporary cache filename.
 
 ## Pagemaker will not open or will not load my Data Set
 
