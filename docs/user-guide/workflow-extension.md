@@ -1,6 +1,6 @@
 ---
 title: "Workflow Extension"
-icon: octicons/plug-24
+icon: octicons/project-symlink-24
 ---
 
 # Workflow Extension

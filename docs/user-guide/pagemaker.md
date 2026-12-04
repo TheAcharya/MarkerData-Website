@@ -1,6 +1,6 @@
 ---
 title: "Pagemaker"
-icon: octicons/file-24
+icon: octicons/file-badge-24
 ---
 
 # Pagemaker
