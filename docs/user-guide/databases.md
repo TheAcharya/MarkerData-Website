@@ -159,13 +159,13 @@ Select the `Open Database Folder in Finder` link to unveil the Finder directory 
 /// caption
 ///
 
-[:octicons-paper-airplane-24: Sending to Notion](/in-action/notion-profile/){ .md-button .md-button--primary }
+!!! guide "[Sending to Notion](/in-action/notion-profile/)"
 
 [![](/assets/template-banner-02.png)](https://soothsayer.notion.site/25939547200e4cbe85bffe5be9d84c14?v=b36de86c42774f4cb1185b862200b492){target="_blank"}
 /// caption
 ///
 
-[:octicons-paper-airplane-24: Creating Shot Library](/in-action/creating-shot-library/){ .md-button .md-button--primary }
+!!! guide "[Creating Shot Library](/in-action/creating-shot-library/)"
 
 ## Airtable Template
 
@@ -173,4 +173,4 @@ Select the `Open Database Folder in Finder` link to unveil the Finder directory 
 /// caption
 ///
 
-[:octicons-paper-airplane-24: Sending to Airtable](/in-action/airtable-profile/){ .md-button .md-button--primary }
+!!! guide "[Sending to Airtable](/in-action/airtable-profile/)"

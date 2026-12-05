@@ -17,8 +17,8 @@ Starting with **Marker Data** version 1.2.0, **Marker Data** now allows users to
 !!! info "Info"
     To use **Pagemaker**, an internet connection is necessary. Rest assured that your Data Set processing remains entirely local, maintaining data integrity and privacy.
 
-[:octicons-paper-airplane-24: Creating PDF](/in-action/creating-pdf/){ .md-button .md-button--primary }
- 
+!!! guide "[Creating PDF](/in-action/creating-pdf/)"
+
 ## Opening Pagemaker
 
 With **Marker Data** opened, click `Open Pagemaker` from File menu. Alternatively, you can press ++cmd+p++ on your keyboard to open **Pagemaker** module.
