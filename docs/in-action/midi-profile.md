@@ -48,7 +48,7 @@ Your browser does not support the video tag.
 !!! info "Info"
     This will display timecode instead of bars & beats to preview their time position.
 
-4. Select all the Markers by pressing `⌘` `A` on your keyboard.
+4. Select all the Markers by pressing ++cmd+a++ on your keyboard.
 5. With all the Markers are selected, select `Copy` under `Edit` menu.
 
 !!! info "Info"

@@ -14,8 +14,8 @@ You can use keyboard shortcuts to quickly accomplish common tasks in **Marker Da
 
 | Action | Shortcut |
 |---|---|
-| Open [Pagemaker](/user-guide/pagemaker/) | `⌘` `P` |
-| Clean Cache | `⌘` `K` |
+| Open [Pagemaker](/user-guide/pagemaker/) | ++cmd+p++ |
+| Clean Cache | ++cmd+k++ |
 
 ## Main Application
 
@@ -34,28 +34,28 @@ You can use keyboard shortcuts to quickly accomplish common tasks in **Marker Da
 
 | Action | Shortcut |
 |---|---|
-| Choose File | `⌘` `O` |
-| Clean Cache | `⌘` `K` |
+| Choose File | ++cmd+o++ |
+| Clean Cache | ++cmd+k++ |
 
 ## Configuration
 
 | Action | Shortcut |
 |---|---|
-| [Make Active Configuration](/user-guide/configurations/#make-active-configuration) | `⌘` `1` ... `⌘` `9` |
-| [Duplicate Configuration](/user-guide/configurations/#duplicate-configuration) | `⌘` `D` |
-| [Update Active Configuration](/user-guide/configurations/#update-active-configuration) | `⌘` `S` |
-| Discard Changes | `⌘` `Z` |
+| [Make Active Configuration](/user-guide/configurations/#make-active-configuration) | ++cmd+1++ … ++cmd+9++ |
+| [Duplicate Configuration](/user-guide/configurations/#duplicate-configuration) | ++cmd+d++ |
+| [Update Active Configuration](/user-guide/configurations/#update-active-configuration) | ++cmd+s++ |
+| Discard Changes | ++cmd+z++ |
 
 ## Databases
 
 | Action | Shortcut |
 |---|---|
-| Clear Merge Only Selection | `⇧` `⌘` `D` |
+| Clear Merge Only Selection | ++shift+cmd+d++ |
 
 ## Pagemaker
 
 | Action | Shortcut |
 |---|---|
-| Open Folder | `⌘` `O` |
-| Export PDF | `⇧` `⌘` `S` |
-| Reload | `⌘` `R` |
+| Open Folder | ++cmd+o++ |
+| Export PDF | ++shift+cmd+s++ |
+| Reload | ++cmd+r++ |

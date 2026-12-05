@@ -49,5 +49,5 @@ Your browser does not support the video tag.
 2. **Marker Data** will start to perform its task.
 3. Click on `Open Pagemaker` button to launch [Pagemaker](/user-guide/pagemaker/).
 4. The simplest way to load your Data Set is by dragging and dropping your extracted data folder directly onto the **Pagemaker**'s `drop zone`.
-5. Once your desired selection or filtering is done, click the `Export PDF` button or press `⇧` `⌘` `P` on your keyboard in the top toolbar to initiate the export process.
+5. Once your desired selection or filtering is done, click the `Export PDF` button or press ++shift+cmd+p++ on your keyboard in the top toolbar to initiate the export process.
 6. Once export completes, you can save it to your desired location.

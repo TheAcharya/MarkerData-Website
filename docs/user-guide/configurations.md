@@ -84,7 +84,7 @@ Quick Configurations Selector
 
 ### Method 4
 
-Starting with **Marker Data** version 1.1.0, you will have the capability to assign a shortcut to your chosen Configuration. Shortcuts can be assigned using key combinations ranging from `⌘` `1` to `⌘` `9`.
+Starting with **Marker Data** version 1.1.0, you will have the capability to assign a shortcut to your chosen Configuration. Shortcuts can be assigned using key combinations ranging from ++cmd+1++ to ++cmd+9++.
 
 1. Right-click on your desired Configuration.
 
@@ -107,7 +107,7 @@ You have the ability to duplicate any Configuration by clicking on the `Duplicat
 
 ### Method 2
 
-Alternatively, you can press `⌘` `D` on your keyboard to `Duplicate` the selected Configuration.
+Alternatively, you can press ++cmd+d++ on your keyboard to `Duplicate` the selected Configuration.
 
 ### Method 3
 
@@ -137,7 +137,7 @@ Go to **Marker Data**'s menu bar, click on `Update Active Configuration` under C
 
 ### Method 3
 
-Press `⌘` `S` on your keyboard to `Update Active Configuration`. You can press `⌘` `s` anywhere within **Marker Data**.
+Press ++cmd+s++ on your keyboard to `Update Active Configuration`. You can press ++cmd+s++ anywhere within **Marker Data**.
 
 ## Delete Configuration
 

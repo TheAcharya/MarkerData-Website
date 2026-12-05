@@ -34,7 +34,7 @@ For further information on distribution and security, please refer to the [FAQ](
 **Marker Data** cannot extract until a valid export destination has been selected.
 
 !!! info "Info"
-    It is important to create your first [Configuration](/user-guide/configurations) with a valid `Export Folder` before exporting. Select a destination under `General` Settings, then press `⌘` `S` to `Update Active Configuration`.
+    It is important to create your first [Configuration](/user-guide/configurations) with a valid `Export Folder` before exporting. Select a destination under `General` Settings, then press ++cmd+s++ to `Update Active Configuration`.
 
 You will see this when:
 
@@ -301,7 +301,7 @@ Enable `Show Progress on Dock Icon` under General → Notifications. Progress ap
 
 ## Clean Cache — when should I use it?
 
-`File` → `Show Cache` reveals the temporary staging folder under `Movies/Marker Data Cache`. `File` → `Clean Cache` (`⌘` `K`) empties that folder only.
+`File` → `Show Cache` reveals the temporary staging folder under `Movies/Marker Data Cache`. `File` → `Clean Cache` (++cmd+k++) empties that folder only.
 
 Use Clean Cache if temporary files have accumulated after many Final Cut Pro drops, Workflow Extension handoffs, or Share Destination exports. It does **not** delete preferences, Configurations, Database Profiles, Logs, or your Export Destination.
 
@@ -310,9 +310,9 @@ Use Clean Cache if temporary files have accumulated after many Final Cut Pro dro
 
 ## Pagemaker will not open or will not load my Data Set
 
-Open **Pagemaker** via `File` → `Open Pagemaker` (`⌘` `P`), or use the `Open Pagemaker` button after a Notion or Airtable extraction completes.
+Open **Pagemaker** via `File` → `Open Pagemaker` (++cmd+p++), or use the `Open Pagemaker` button after a Notion or Airtable extraction completes.
 
-Pagemaker expects a Notion or Airtable extract folder containing the JSON manifest and related media. Drag that folder onto the Pagemaker drop zone, or choose the folder with `⌘` `O`. CSV- or Excel-only extracts are not suitable for Pagemaker.
+Pagemaker expects a Notion or Airtable extract folder containing the JSON manifest and related media. Drag that folder onto the Pagemaker drop zone, or choose the folder with ++cmd+o++. CSV- or Excel-only extracts are not suitable for Pagemaker.
 
 An internet connection is required to load the Pagemaker interface; Data Set processing remains local. See [Pagemaker](/user-guide/pagemaker) and [Creating PDF](/in-action/creating-pdf).
 

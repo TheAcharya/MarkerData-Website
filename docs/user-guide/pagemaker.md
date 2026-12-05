@@ -21,7 +21,7 @@ Starting with **Marker Data** version 1.2.0, **Marker Data** now allows users to
  
 ## Opening Pagemaker
 
-With **Marker Data** opened, click `Open Pagemaker` from File menu. Alternatively, you can press `⌘` `P` on your keyboard to open **Pagemaker** module.
+With **Marker Data** opened, click `Open Pagemaker` from File menu. Alternatively, you can press ++cmd+p++ on your keyboard to open **Pagemaker** module.
 
 Additionally, if you are working with Notion or Airtable profiles, an `Open Pagemaker` button will appear upon completion of the extraction process. You may click this button to access the module as well.
 
@@ -43,7 +43,7 @@ The simplest way to load your Data Set is by dragging and dropping your extracte
 
 ### Choose Folder
 
-Alternatively, click the drop zone or by pressing `⌘` `O` on your keyboard to open a folder browser dialog. Navigate to your extracted data folder and select it. This method is particularly useful for users who prefer traditional file navigation.
+Alternatively, click the drop zone or by pressing ++cmd+o++ on your keyboard to open a folder browser dialog. Navigate to your extracted data folder and select it. This method is particularly useful for users who prefer traditional file navigation.
 
 !!! info "Info"
     Once loaded, **Pagemaker** automatically processes your Data Set, mapping metadata and resolving image paths. After successful loading, your Markers will be displayed in a responsive grid layout. The project name will appear at the top of the page for easy identification.
@@ -204,7 +204,7 @@ Higher compression results in smaller file sizes, while lower compression retain
 
 ## Export PDF
 
-Transform your selected markers into professionally formatted PDF documents with **Pagemaker**'s export functionality. Click the `Export PDF` button or press `⇧` `⌘` `P` on your keyboard in the top toolbar to initiate the export process.
+Transform your selected markers into professionally formatted PDF documents with **Pagemaker**'s export functionality. Click the `Export PDF` button or press ++shift+cmd+p++ on your keyboard in the top toolbar to initiate the export process.
 
 The PDF will automatically use your current:
 
@@ -227,7 +227,7 @@ The PDF export is automatically named using the format `[ProjectName]-[Date]-[Ti
     All exported PDFs are available in A4 size only.
 
 !!! info "Info"
-    **Pagemaker** operates within an ephemeral session, meaning no settings are preserved. The session resets when **Pagemaker**'s window is closed, the `Reload` button is clicked, or `⌘` `R` is pressed.
+    **Pagemaker** operates within an ephemeral session, meaning no settings are preserved. The session resets when **Pagemaker**'s window is closed, the `Reload` button is clicked, or ++cmd+r++ is pressed.
 
 !!! info "Info"
     **Pagemaker** offers basic support for emojis. During PDF export, emojis are automatically converted into descriptive text. For example, `🔥 Metaburner` will be rendered as `[fire] Metaburner`.
