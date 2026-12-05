@@ -198,10 +198,10 @@ Select the `Open macOS Notification Settings` link to open macOS Notification Se
 
 Pressing `Check for Updates` button would check for the latest release for **Marker Data**.
 
-### Automatically check for updates
+### Automatically Check for Updates
 
 You can enable `Automatically check for updates` to automatically check for the latest release for **Marker Data**.
 
-### Automatically download updates
+### Automatically Download Updates
 
 Enabling `Automatically download updates` would automatically download for the latest release of **Marker Data**.
