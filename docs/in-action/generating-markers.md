@@ -74,7 +74,7 @@ Count Mode Prompt in DeepSeek
 
 <br>
 
-<video class="md-videojs" controls width="1920" preload="auto" playsinline>
+<video class="docs-videojs" controls width="1920" preload="auto" playsinline>
   <source src="/assets/md-marker-generation-04.mp4" type="video/mp4">
 Your browser does not support the video tag.
 </video>
@@ -134,7 +134,7 @@ Interval Mode Prompt in DeepSeek
 
 <br>
 
-<video class="md-videojs" controls width="1920" preload="auto" playsinline>
+<video class="docs-videojs" controls width="1920" preload="auto" playsinline>
   <source src="/assets/md-marker-generation-05.mp4" type="video/mp4">
 Your browser does not support the video tag.
 </video>

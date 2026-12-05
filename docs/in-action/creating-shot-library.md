@@ -58,7 +58,7 @@ Configuration Setup
 
 ## Final Cut Pro to Notion (Shot Library Template)
 
-<video class="md-videojs" controls width="1920" preload="auto" playsinline>
+<video class="docs-videojs" controls width="1920" preload="auto" playsinline>
   <source src="/assets/md-creating-shot-library-03.mp4" type="video/mp4">
 Your browser does not support the video tag.
 </video>

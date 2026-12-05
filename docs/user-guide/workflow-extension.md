@@ -43,7 +43,7 @@ By <span class="md-badge">Default</span>, **Marker Data** extracts all roles. Ho
 !!! info "Info"
     You may be required to perform [Update Active Configuration](/user-guide/configurations/#update-active-configuration) to preserve your role selections during the extraction process.
 
-<video class="md-videojs" controls width="1920" preload="auto" playsinline>
+<video class="docs-videojs" controls width="1920" preload="auto" playsinline>
   <source src="/assets/md-workflow-extension-roles.mp4" type="video/mp4">
 Your browser does not support the video tag.
 </video>

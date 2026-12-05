@@ -130,7 +130,7 @@ Select the `Open Full Disk Access` link to open macOS's Full Disk Access Setting
 
 By <span class="md-badge">Default</span>, **Marker Data** extracts all roles. However, the Role tab permits targeted extractions based on your specific role selections. The Role tab is always synchronised with the [Roles tab of the Workflow Extension](/user-guide/workflow-extension/#roles). Should you wish to save your roles selection, you may perform [Update Active Configuration](/user-guide/configurations/#update-active-configuration) to preserve your choices.
 
-<video class="md-videojs" controls width="1920" preload="auto" playsinline>
+<video class="docs-videojs" controls width="1920" preload="auto" playsinline>
   <source src="/assets/md-general-settings-roles.mp4" type="video/mp4">
 Your browser does not support the video tag.
 </video>

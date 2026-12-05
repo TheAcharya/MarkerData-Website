@@ -20,7 +20,7 @@ When grappling with the complexities of a sizeable timeline, managing multiple t
 
 This approach seamlessly integrates with **Marker Data**'s Queue system, consolidating all extracted Data Sets within a single, centralised Queue window. Here, users are can assign specific [Database Profiles](/user-guide/databases) to each individual Data Set prior to initiating the upload sequence with the simple click of the `Start Upload` button.
 
-<video class="md-videojs" controls width="1920" preload="auto" playsinline>
+<video class="docs-videojs" controls width="1920" preload="auto" playsinline>
   <source src="/assets/md-queue-01.mp4" type="video/mp4">
 Your browser does not support the video tag.
 </video>

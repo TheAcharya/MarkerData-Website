@@ -30,7 +30,7 @@ Create Configuration for Excel
 
 ## Final Cut Pro to Excel
 
-<video class="md-videojs" controls width="1920" preload="auto" playsinline>
+<video class="docs-videojs" controls width="1920" preload="auto" playsinline>
   <source src="/assets/md-send-to-excel-02.mp4" type="video/mp4">
 Your browser does not support the video tag.
 </video>
