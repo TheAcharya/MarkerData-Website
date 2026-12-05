@@ -8,7 +8,7 @@ description: "Marker Data allows users to extract, convert & create databases fr
 
 Marker Data allows users to extract, convert & create databases from Final Cut Pro’s marker metadata.
 
-> [:octicons-desktop-download-24: Download the latest release.](https://github.com/TheAcharya/MarkerData/releases/latest)
+!!! download "[Download the latest release.](https://github.com/TheAcharya/MarkerData/releases/latest)"
 
 ![](/static/marker-data-social-card.png)
 /// caption
