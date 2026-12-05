@@ -6,6 +6,8 @@ site_name = "Marker Data"
 site_url = "http://markerdata.theacharya.co"
 site_description = "Marker Data allows users to extract, convert & create databases from Final Cut Pro’s marker metadata."
 site_author = "The Acharya"
+repo_url = "https://github.com/TheAcharya/MarkerData"
+repo_name = "Marker Data"
 copyright = '&copy; Copyright 2027 <a href="https://tech.theacharya.co">The Acharya</a>. All rights reserved. · <a href="/license/">License</a>'
 docs_dir = "docs"
 site_dir = "site"
