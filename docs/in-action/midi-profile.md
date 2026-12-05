@@ -27,7 +27,7 @@ Create Configuration for MIDI
 
 ## Final Cut Pro to Logic Pro
 
-<video controls width="1920">
+<video class="md-videojs" controls width="1920" preload="auto" playsinline>
   <source src="/assets/md-send-to-midi-02.mp4" type="video/mp4">
 Your browser does not support the video tag.
 </video>

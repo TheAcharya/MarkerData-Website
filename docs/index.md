@@ -49,63 +49,63 @@ The avant-garde Marker extraction application crafted for [Final Cut Pro](https:
 
 ??? video "Send to Notion"
 
-    <video controls playsinline preload="metadata" poster="/assets/md-send-to-notion-03.gif" width="1920">
+    <video class="md-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/md-send-to-notion-03.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
 
 ??? video "Send to Airtable"
 
-    <video controls playsinline preload="metadata" poster="/assets/md-send-to-airtable-03.gif" width="1920">
+    <video class="md-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/md-send-to-airtable-03.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
 
 ??? video "Send to Logic Pro"
 
-    <video controls playsinline preload="metadata" poster="/assets/md-send-to-midi-02.gif" width="1920">
+    <video class="md-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/md-send-to-midi-02.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
 
 ??? video "Send to Excel"
 
-    <video controls playsinline preload="metadata" poster="/assets/md-send-to-excel-02.gif" width="1920">
+    <video class="md-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/md-send-to-excel-02.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
 
 ??? video "Create YouTube Chapters"
 
-    <video controls playsinline preload="metadata" poster="/assets/md-send-to-youtube-02.gif" width="1920">
+    <video class="md-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/md-send-to-youtube-02.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
 
 ??? video "Creating Shot Library"
 
-    <video controls playsinline preload="metadata" poster="/assets/md-creating-shot-library-03.gif" width="1920">
+    <video class="md-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/md-creating-shot-library-03.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
 
 ??? video "Creating PDF"
 
-    <video controls playsinline preload="metadata" poster="/assets/md-pagemaker-creating-pdf-02.gif" width="1920">
+    <video class="md-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/md-pagemaker-creating-pdf-02.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
 
 ??? video "Utilising Workflow Extension"
 
-    <video controls playsinline preload="metadata" poster="/assets/md-workflow-extension-roles.gif" width="1920">
+    <video class="md-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/md-workflow-extension-roles.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
 
 ??? video "Queue in Action"
 
-    <video controls playsinline preload="metadata" poster="/assets/md-queue-01.gif" width="1920">
+    <video class="md-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/md-queue-01.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>

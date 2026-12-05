@@ -54,7 +54,7 @@ Configuration Setup
 
 ## Final Cut Pro to Notion (Marker Data Template)
 
-<video controls width="1920">
+<video class="md-videojs" controls width="1920" preload="auto" playsinline>
   <source src="/assets/md-send-to-notion-03.mp4" type="video/mp4">
 Your browser does not support the video tag.
 </video>
@@ -68,7 +68,7 @@ Your browser does not support the video tag.
 
 In the event that you seek to update and merge select column data, you may employ the 'Merge only' option. In this example, our focus is solely on updating the `Notes` column. Nevertheless, it is imperative to also enable the `Icon Image` option to ensure the page icons of individual Notion entries remain intact. Otherwise, page icon will be empty.
 
-<video controls width="1920">
+<video class="md-videojs" controls width="1920" preload="auto" playsinline>
   <source src="/assets/md-send-to-notion-04.mp4" type="video/mp4">
 Your browser does not support the video tag.
 </video>
