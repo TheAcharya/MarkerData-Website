@@ -138,7 +138,7 @@ As an independent developer, we have elected to support only the current and imm
 
 ## Does Marker Data support Intel-based Macs?
 
-No. Starting with **Marker Data** version 1.1.0, application is exclusively build and optimised for Apple Silicon only.
+No. Starting with **Marker Data** version 1.1.0, application is exclusively build and optimised for Apple silicon only.
 
 ## Can iCloud Sync Be Integrated for Marker Data’s Configuration and Database Profiles?
 
@@ -169,7 +169,7 @@ However, users who have both versions installed simultaneously may encounter con
 
 **Marker Data** is designed to operate solely on your computer, without any collection of personal information. All processes and data manipulations occur locally, ensuring that your sensitive information remains confidential and secure. However, it's important to note that when you choose to upload data to platforms such as [Notion](https://www.notion.com/security), [Airtable](https://www.airtable.com/company/trust-and-security) or [Dropbox](https://www.dropbox.com/privacy), your information is subject to their respective privacy policies. We encourage you to read and familiarise yourself with their security & privacy policies to understand how they handle your data. Rest assured, our commitment to privacy means you can enjoy the benefits of our application without compromising your personal data.
 
-## Was AI or LLMs used in the development of Marker Data?
+## Were AI and LLMs used in the development of Marker Data?
 
 Prior to version 2.0.0, the entire codebase was written by hand, including its dependencies such as [MarkersExtractor](https://github.com/TheAcharya/MarkersExtractor), which is still maintained by hand.
 
