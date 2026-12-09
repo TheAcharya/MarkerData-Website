@@ -17,7 +17,7 @@ icon: octicons/file-24
 
 Within Final Cut Pro, the capability to extract individual still frames is present through the utilisation of the native Save Current Frame preset, which can be seamlessly integrated into the [share destination](https://support.apple.com/en-sg/guide/final-cut-pro/ver9fd008a21/mac) menu. While the software inherently supports the batch exportation of clips, it is noteworthy that, for still frames, the process remains constrained to a one-by-one basis. Nevertheless, a solution lies in the creation of a [Custom Compressor Setting](https://support.apple.com/en-sg/guide/compressor/cpsr52823a16/mac) tailored specifically for the batch export of still frames. It is imperative to acknowledge that despite the implementation of this customised setting, a manual process involving the transfer of desired clips into compound clips and subsequent frame selection is requisite for optimal results.
 
-![Excerpts from Josh Beal’s Video](/assets/jb-batch_export_still_frames.gif)
+![](/assets/jb-batch_export_still_frames.gif)
 /// caption
 Excerpts from Josh Beal’s Video
 ///
@@ -29,7 +29,7 @@ Excerpts from Josh Beal’s Video
 
 An application of notable repute, [Producer’s Best Friend](https://intelligentassistance.com/producer-s-best-friend.html), offers a sophisticated utility for Final Cut Pro users. Leveraging the FCPXML file format, this tool facilitates the meticulous extraction of comprehensive metadata from any given timeline, presenting users with the capability to systematically compile this information into a structured spreadsheet. Remarkably adept in its functionality, Producer’s Best Friend stands out as an exceptional resource, particularly for the purpose of generating and extracting targeted reports derived from diverse Final Cut Pro projects.
 
-![Excerpts from Josh Beal’s Video](/assets/jb-extract_metadata.gif)
+![](/assets/jb-extract_metadata.gif)
 /// caption
 Excerpts from Josh Beal’s Video
 ///
@@ -41,7 +41,7 @@ Excerpts from Josh Beal’s Video
 
 Josh Beal employs Airtable as the cornerstone for his dataset management. Undoubtedly, Airtable stands as a potent cloud-based database application, boasting a plethora of attributes ranging from automations, scripting, and extensions to robust features for report generation and collaborative efforts. However, it is essential to note that users may incur a considerable expense, particularly with regard to collaborative expansion and the acquisition of additional user licenses, as detailed in the pricing structure [here](https://www.airtable.com/pricing). Furthermore, certain advanced database views and features are restricted to higher-tier paywall access. Consequently, exploring alternative database platforms becomes an advisable consideration for the discerning end user.
 
-![Excerpts from Josh Beal’s Video](/assets/jb-airtable_database.gif)
+![](/assets/jb-airtable_database.gif)
 /// caption
 Excerpts from Josh Beal’s Video
 ///
@@ -53,7 +53,7 @@ Excerpts from Josh Beal’s Video
 
 Numerous methodologies exist for generating Burn-In labels on still frames. Josh Beal employs a sophisticated approach by utilising a specialised [Effect Template](https://support.apple.com/en-sg/guide/motion/motn141bbb1f/mac) within Final Cut Pro, derived from Apple Motion. This template serves as a pivotal tool in crafting the desired Burn-In label on individual frames."
 
-![Excerpts from Josh Beal’s Video](/assets/jb-burn-ins.gif)
+![](/assets/jb-burn-ins.gif)
 /// caption
 Excerpts from Josh Beal’s Video
 ///

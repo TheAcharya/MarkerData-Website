@@ -5,7 +5,7 @@ icon: octicons/upload-24
 
 # Queue
 
-![Queue Window](/assets/md-queue.png)
+![](/assets/md-queue.png)
 /// caption
 Queue Window
 ///
@@ -44,7 +44,7 @@ Your browser does not support the video tag.
 
 In the scenario where **Marker Data** has been deployed onto additional computers, the duplication of Data Sets from one system to another is easily achievable. These Data Sets may be selectively copied within an existing [Export Destination](/user-guide/general/#export-destination), or alternatively, a new [Configurations](/user-guide/configurations) can be created to accommodate them. **Marker Data** will automatically load and list Data Set in Queue Window.
 
-![Load from Export Destination](/assets/md-queue-02.gif)
+![](/assets/md-queue-02.gif)
 /// caption
 Load from Export Destination
 ///
@@ -56,7 +56,7 @@ Load from Export Destination
 
 **Marker Data** possesses the capability to discerningly list extracted Data Sets into the Queue window via the intuitive action of Drag & Drop.
 
-![Drag & Drop to Queue Window](/assets/md-queue-03.gif)
+![](/assets/md-queue-03.gif)
 /// caption
 Drag & Drop to Queue Window
 ///

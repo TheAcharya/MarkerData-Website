@@ -33,7 +33,7 @@ social:
 
 5. Type `Shot ID` into `Rename Key Column` field. 
 
-![Rename Key Column](/assets/md-creating-shot-library-01.png)
+![](/assets/md-creating-shot-library-01.png)
 /// caption
 Rename Key Column
 ///
@@ -42,7 +42,7 @@ Rename Key Column
 
 ## Configuration Setup
 
-![Configuration Setup](/assets/md-creating-shot-library-02.gif)
+![](/assets/md-creating-shot-library-02.gif)
 /// caption
 Configuration Setup
 ///

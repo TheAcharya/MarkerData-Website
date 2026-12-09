@@ -7,7 +7,7 @@ icon: octicons/goal-24
 
 ## Come on <a href="https://interstellarfilm.fandom.com/wiki/TARS" target="_blank">TARS</a>!
 
-![TARS translated quantum gravitational data into Morse code for Cooper to transmit from Gargantua's tesseract to Murph's watch on Earth. Similarly, Marker Data streamlines the translation and transmission of Final Cut Pro's Marker metadata to databases effortlessly.](assets/interstellar_01.gif)
+![](assets/interstellar_01.gif)
 /// caption
 TARS translated quantum gravitational data into Morse code for Cooper to transmit from Gargantua's tesseract to Murph's watch on Earth. Similarly, Marker Data streamlines the translation and transmission of Final Cut Pro's Marker metadata to databases effortlessly.
 ///

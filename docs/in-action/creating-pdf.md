@@ -22,7 +22,7 @@ social:
 
 ## Configuration Setup
 
-![Configuration Setup](/assets/md-pagemaker-creating-pdf-01.gif)
+![](/assets/md-pagemaker-creating-pdf-01.gif)
 /// caption
 Configuration Setup
 ///

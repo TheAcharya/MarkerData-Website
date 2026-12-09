@@ -7,7 +7,7 @@ icon: octicons/key-24
 
 ## Obtain your Workspace Name
 
-![Workspace Name](/assets/notion_workspace.png)
+![](/assets/notion_workspace.png)
 /// caption
 Workspace Name
 ///
@@ -31,7 +31,7 @@ Workspace Name
 
 1. Go to your Notion Database, and right-click on the view and click **Copy link to view**.
 
-![Copy Notion URL](/assets/notion_url.png)
+![](/assets/notion_url.png)
 /// caption
 Copy Notion URL
 ///

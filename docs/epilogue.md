@@ -7,7 +7,7 @@ icon: octicons/rocket-24
 
 ## <a href="https://www.youtube.com/watch?v=FwdvVuK7a88" target="_blank">Where We're Going</a>
 
-![Cooper and TARS embarks on a new journey.](assets/interstellar_02.gif)
+![](assets/interstellar_02.gif)
 /// caption
 Cooper and TARS embarks on a new journey.
 ///

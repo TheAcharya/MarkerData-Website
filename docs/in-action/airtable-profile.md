@@ -31,7 +31,7 @@ social:
 !!! info "Info"
     It is presumed that you have acquired and inputted your [Airtable Personal Access Token](/databases/airtable-prerequisite/#obtain-your-personal-access-token).
 
-![Base ID and Table ID](/assets/md-send-to-airtable-01.png)
+![](/assets/md-send-to-airtable-01.png)
 /// caption
 Base ID and Table ID
 ///
@@ -40,7 +40,7 @@ Base ID and Table ID
 
 ## Configuration Setup
 
-![Paste Base ID and Table ID](/assets/md-send-to-airtable-02.gif)
+![](/assets/md-send-to-airtable-02.gif)
 /// caption
 Paste Base ID and Table ID
 ///

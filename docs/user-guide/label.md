@@ -5,7 +5,7 @@ icon: octicons/tag-24
 
 # Label Settings
 
-![Label Settings](/assets/md-label-settings.png)
+![](/assets/md-label-settings.png)
 /// caption
 Label Settings
 ///
@@ -73,7 +73,7 @@ One may activate the colour pop-over by clicking on the Color Well, or alternati
 
 You can specify your preferred Horizontal Alignment for the Label. By <span class="md-badge">Default</span>, the Horizontal Alignment is configured to `Left`.
 
-![Horizontal set to Left, Vertical set to Top](/assets/md-label-settings_02.png)
+![](/assets/md-label-settings_02.png)
 /// caption
 Horizontal set to Left, Vertical set to Top
 ///
@@ -82,7 +82,7 @@ Horizontal set to Left, Vertical set to Top
 
 You can specify your preferred Vertical Alignment for the Label. By <span class="md-badge">Default</span>, the Vertical Alignment is configured to `Top`.
 
-![Horizontal set to Right, Vertical set to Bottom](/assets/md-label-settings_03.png)
+![](/assets/md-label-settings_03.png)
 /// caption
 Horizontal set to Right, Vertical set to Bottom
 ///
@@ -118,7 +118,7 @@ In the section labeled `Available Overlays`, select the desired Overlays by clic
 
 In the Copyright field, you has the option to input personalised text, such as your name or the name of your production company. The Copyright field will be disabled when it is empty.
 
-![Notes, Clip Type, Clip Name and Copyright enabled](/assets/md-label-settings_04.png)
+![](/assets/md-label-settings_04.png)
 /// caption
 Notes, Clip Type, Clip Name and Copyright enabled
 ///
@@ -127,7 +127,7 @@ Notes, Clip Type, Clip Name and Copyright enabled
 
 Enable the checkbox in order to omit Overlay Names from the burn-in process on images.
 
-![Hide Overlay Names enabled](/assets/md-label-settings_05.png)
+![](/assets/md-label-settings_05.png)
 /// caption
 Hide Overlay Names enabled
 ///

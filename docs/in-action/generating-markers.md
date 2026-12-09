@@ -24,7 +24,7 @@ Users interested in procedural Marker extraction can take advantage of the [Mark
 
 ## Configuration Setup
 
-![Configuration Setup](/assets/md-marker-generation-01.gif)
+![](/assets/md-marker-generation-01.gif)
 /// caption
 Configuration Setup
 ///
@@ -67,7 +67,7 @@ List them in code block.
 !!! info "Info"
     DeekSeek is used for this demonstration.
 
-![Count Mode Prompt in DeepSeek](/assets/md-marker-generation-02.gif)
+![](/assets/md-marker-generation-02.gif)
 /// caption
 Count Mode Prompt in DeepSeek
 ///
@@ -127,7 +127,7 @@ List them in code block.
 !!! info "Info"
     DeekSeek is used for this demonstration.
 
-![Interval Mode Prompt in DeepSeek](/assets/md-marker-generation-03.gif)
+![](/assets/md-marker-generation-03.gif)
 /// caption
 Interval Mode Prompt in DeepSeek
 ///

@@ -5,7 +5,7 @@ icon: octicons/home-24
 
 # Extract
 
-![Extract Window](/assets/md-main.png)
+![](/assets/md-main.png)
 /// caption
 Extract Window
 ///
@@ -20,7 +20,7 @@ Extract Window
 
 ## Drag and Drop
 
-![Extract Window](/assets/md-main-01.gif)
+![](/assets/md-main-01.gif)
 /// caption
 Extract Window
 ///

@@ -5,7 +5,7 @@ icon: octicons/image-24
 
 # Image Settings
 
-![Image Settings](/assets/md-image-settings.png)
+![](/assets/md-image-settings.png)
 /// caption
 Image Settings
 ///
@@ -18,7 +18,7 @@ In the Naming Mode feature, you have the ability to designate your preferred `Ma
 
 Alternatively, you can opt for `Name` or `Notes` as your preferred `Marker ID`, catering to diverse workflow requirements. Such choices are particularly advantageous for the creation of a Visual Effects (VFX) Database, as outlined in more detail [here](/faq/#what-constitutes-an-optimal-methodology-for-the-nomenclature-of-visual-effects-identification-vfx-ids-within-a-workflow). In the cases of `Name` and `Notes`, it is advisable to input unique text values to ensure distinctiveness. In instances where text values are identical, **Marker Data** autonomously appends a numerical suffix to the filename for differentiation.
 
-![Selecting Naming Mode](/assets/md-image-settings_01.png)
+![](/assets/md-image-settings_01.png)
 /// caption
 Selecting Naming Mode
 ///
@@ -82,12 +82,12 @@ By <span class="md-badge">Default</span>, the height selection feature is deacti
 
 You have the flexibility to designate distinct `Quality` values for the `JPG` Image Format, with lower values resulting in reduced file sizes. Notably, the `Quality` setting is initially inaccessible, appearing greyed out by <span class="md-badge">Default</span>, and exclusively applicable to the `JPG` format. The <span class="md-badge">Default</span> setting for Quality is established at `100`.
 
-![Quality set to 100](/assets/md-image-settings_02.jpg)
+![](/assets/md-image-settings_02.jpg)
 /// caption
 Quality set to 100
 ///
 
-![Quality set to 10](/assets/md-image-settings_03.jpg)
+![](/assets/md-image-settings_03.jpg)
 /// caption
 Quality set to 10
 ///
@@ -105,12 +105,12 @@ The Frames per Second (FPS) parameter is initially disabled by <span class="md-b
 
 The Size (%) parameter is initially disabled, displaying in a greyed out state by <span class="md-badge">Default</span>. This option is exclusive to the `GIF` Image Format, with the <span class="md-badge">Default</span> value pre-set at `2`.
 
-![GIF with 10 FPS and 2 Sec Span](/assets/md-image-settings_04.gif)
+![](/assets/md-image-settings_04.gif)
 /// caption
 GIF with 10 FPS and 2 Sec Span
 ///
 
-![GIF with 15 FPS and 3 Sec Span](/assets/md-image-settings_05.gif)
+![](/assets/md-image-settings_05.gif)
 /// caption
 GIF with 15 FPS and 3 Sec Span
 ///

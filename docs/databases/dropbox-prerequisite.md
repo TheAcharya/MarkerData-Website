@@ -19,7 +19,7 @@ Airtable's API does not allow direct uploading of attachments. In order to uploa
 !!! info "Info"
     The name of the App can be unique and personal to you.
 
-![Create a new app on the DBX Platform](/assets/dropbox_01.png)
+![](/assets/dropbox_01.png)
 /// caption
 Create a new app on the DBX Platform
 ///
@@ -28,7 +28,7 @@ Create a new app on the DBX Platform
 8. Set the permissions as shown on the screenshot.
 9. Click on **Submit** at the bottom.
 
-![Setting the permissions](/assets/dropbox_02.png)
+![](/assets/dropbox_02.png)
 /// caption
 Setting the permissions
 ///
@@ -36,7 +36,7 @@ Setting the permissions
 10. Go to the Settings tab.
 11. You will see your App key.
 
-![Sample App key](/assets/dropbox_03.png)
+![](/assets/dropbox_03.png)
 /// caption
 Sample App key
 ///

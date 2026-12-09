@@ -13,7 +13,7 @@ Notwithstanding the emphasis on user-friendly design, this website stands ready 
 
 ## Install
 
-![Marker Data's DMG](/assets/md-install.png)
+![](/assets/md-install.png)
 /// caption
 Marker Data's DMG
 ///
@@ -38,14 +38,14 @@ Marker Data's DMG
 
 It is imperative to review Marker Data’s Onboarding information and instructions to familiarise yourself with its key features and perform necessary initial steps before using the application.
 
-![Marker Data's Onboarding Screen](/assets/md-onboarding.gif)
+![](/assets/md-onboarding.gif)
 /// caption
 Marker Data's Onboarding Screen
 ///
 
 ## Uninstall
 
-![Marker Data Uninstaller App](/assets/md-uninstall.png)
+![](/assets/md-uninstall.png)
 /// caption
 Marker Data Uninstaller App
 ///

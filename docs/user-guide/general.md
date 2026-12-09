@@ -5,7 +5,7 @@ icon: octicons/gear-24
 
 # General Settings
 
-![General Settings](/assets/md-general-settings.png)
+![](/assets/md-general-settings.png)
 /// caption
 General Settings
 ///
@@ -38,7 +38,7 @@ Select your desired Folder Format.
 
 ## Extraction Profile
 
-![Extraction Profiles](/assets/md-general-settings-extraction-profile.png)
+![](/assets/md-general-settings-extraction-profile.png)
 /// caption
 Extraction Profiles
 ///
@@ -63,7 +63,7 @@ Select your desired Extraction Profile.
 
 ### Enable Subframes
 
-![Final Cut Pro's Time Display](/assets/fcp-subframes.png)
+![](/assets/fcp-subframes.png)
 /// caption
 Final Cut Pro's Time Display
 ///

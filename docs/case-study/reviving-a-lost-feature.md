@@ -11,14 +11,14 @@ Marker Export was one necessary minor feature from Final Cut Pro 7. It allowed t
 
 Once the user has added markers to his or her timeline, you could export them by going to `File`, `Export`, `Markers List as Text`. This will bring up the Marker Export window, where you can choose the format and location of the exported marker file. You could export markers in tab-delimited text with different export options.
 
-![Markers List as Text](/assets/fcp7_markers_1.png)
+![](/assets/fcp7_markers_1.png)
 /// caption
 Markers List as Text
 ///
 
 When you export markers, Final Cut Pro 7 includes all the marker information, such as the name, comment, and duration, as well as the position in the timeline. This allowed the user and collaborators to reference specific points in the project and stay organised throughout the editing process productively.
 
-![Export Options](/assets/fcp7_markers_2.png)
+![](/assets/fcp7_markers_2.png)
 /// caption
 Export Options
 ///

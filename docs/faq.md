@@ -17,19 +17,19 @@ Extraction through the [Share Destination](/user-guide/share-destination) encomp
 
 In instances where Markers coincide, **Marker Data** will adeptly rectify any conflicts arising from overlapping Marker ID such as Timecode, Name, or Notes.
 
-![Marker Collision](assets/fcp_marker_collision_01.png)
+![](assets/fcp_marker_collision_01.png)
 /// caption
 Marker Collision
 ///
 
 **Marker Data** will create unique Marker IDs through an automated process of appending a numerical suffix to both the Marker ID and the Image Filename.
 
-![Unique Marker ID](assets/fcp_marker_collision_02.png)
+![](assets/fcp_marker_collision_02.png)
 /// caption
 Unique Marker ID
 ///
 
-![Unique Image Filename](assets/fcp_marker_collision_03.png)
+![](assets/fcp_marker_collision_03.png)
 /// caption
 Unique Image Filename
 ///
@@ -42,7 +42,7 @@ Should you wish to extract markers from within a Compound Clip, a straightforwar
 
 ## What behavioural logic arise in the event when Markers are intentionally obscured by trimmed clips?
 
-![Obscured Markers](assets/fcp-obscured-markers.gif)
+![](assets/fcp-obscured-markers.gif)
 /// caption
 Obscured Markers
 ///
@@ -146,7 +146,7 @@ While integrating iCloud Sync for **Marker Data**’s Configuration and Database
 
 Users can, however, manually back up their Configuration and Database Profiles to a preferred location as needed. For those requiring a more robust synchronisation solution, we recommend [PostSync](https://chrisroyfilms.com/postsync/), which fully supports **Marker Data**’s Configuration and Database Profiles.
 
-![PostSync](assets/postsync.png)
+![](assets/postsync.png)
 /// caption
 PostSync
 ///
