@@ -5,6 +5,19 @@ icon: octicons/project-roadmap-24
 
 # Release Notes
 
+### 2.2.1 (30)
+
+**🎉 Released:**
+- 10th December 2026
+
+**🔨 Improvements:**
+- Updated Marker Data Website
+
+**🐞 Bug Fix:**
+- Fixed typos in alerts and notifications
+
+---
+
 ### 2.2.0 (29)
 
 **🎉 Released:**
@@ -29,7 +42,7 @@ icon: octicons/project-roadmap-24
 
 **🐞 Bug Fix:**
 
-- Fixed build warnings that appeared in Xcode 27.
+- Fixed build warnings that appeared in Xcode 27
 
 ---
 
@@ -41,7 +54,7 @@ icon: octicons/project-roadmap-24
 
 **🔨 Improvements:**
 
-- Updated Marker Data's DMG background.
+- Updated Marker Data's DMG background
 
 ---
 
@@ -53,9 +66,9 @@ icon: octicons/project-roadmap-24
 
 **🐞 Bug Fix:**
 
-- Pagemaker alerts now show the app icon instead of a generic “Alert” title.
-- Duplicating a database profile now reports why it failed.
-- Failed extractions now appear once in Failed Tasks, with the actual error.
+- Pagemaker alerts now show the app icon instead of a generic “Alert” title
+- Duplicating a database profile now reports why it failed
+- Failed extractions now appear once in Failed Tasks, with the actual error
 
 ---
 
@@ -67,8 +80,8 @@ icon: octicons/project-roadmap-24
 
 **🐞 Bug Fix:**
 
-- Launch no longer crashes on Macs that do not have Final Cut Pro installed.
-- File menu now lists app actions first, with Close last.
+- Launch no longer crashes on Macs that do not have Final Cut Pro installed
+- File menu now lists app actions first, with Close last
 
 ---
 
@@ -262,7 +275,7 @@ icon: octicons/project-roadmap-24
 
 - Update Notion Database Profile validation
 - Updated Notion Module CSV2Notion Neo to version 2.0.0
-- Notion module have been migrated from unofficial Notion private API to official [Notion API](https://www.notion.com/my-integrations) 
+- Notion module have been migrated from unofficial Notion private API to official [Notion API](https://www.notion.com/my-integrations)
 - Notion Database URL is now a required field
 - Automatic database creation is no longer supported
 - Updated [Database Settings](https://markerdata.theacharya.co/user-guide/databases/) guide
