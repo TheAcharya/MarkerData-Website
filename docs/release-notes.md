@@ -8,12 +8,15 @@ icon: octicons/project-roadmap-24
 ### 2.2.1 (30)
 
 **🎉 Released:**
+
 - 10th December 2026
 
 **🔨 Improvements:**
+
 - Updated Marker Data Website
 
 **🐞 Bug Fix:**
+
 - Fixed typos in alerts and notifications
 
 ---
