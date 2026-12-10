@@ -26,7 +26,7 @@ Create Configuration for Excel
 4. Return back to Configurations to [Update Active Configuration](/user-guide/configurations/#update-active-configuration)
 
 !!! info "Info"
-    Embedding extracted images with a Color Swatch Palette is not supported.
+    Embedding extracted images with a Colour Swatch Palette is not supported.
 
 ## Final Cut Pro to Excel
 

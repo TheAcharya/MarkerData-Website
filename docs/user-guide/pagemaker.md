@@ -43,7 +43,7 @@ The simplest way to load your Data Set is by dragging and dropping your extracte
 
 ### Choose Folder
 
-Alternatively, click the drop zone or by pressing ++cmd+o++ on your keyboard to open a folder browser dialog. Navigate to your extracted data folder and select it. This method is particularly useful for users who prefer traditional file navigation.
+Alternatively, click the drop zone or by pressing ++cmd+o++ on your keyboard to open a folder browser dialogue. Navigate to your extracted data folder and select it. This method is particularly useful for users who prefer traditional file navigation.
 
 !!! info "Info"
     Once loaded, **Pagemaker** automatically processes your Data Set, mapping metadata and resolving image paths. After successful loading, your Markers will be displayed in a responsive grid layout. The project name will appear at the top of the page for easy identification.

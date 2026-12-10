@@ -318,7 +318,7 @@ An internet connection is required to load the Pagemaker interface; Data Set pro
 
 ## Library folders failed to initialise
 
-On first launch, **Marker Data** creates its Application Support folders (preferences, Configurations, Database Profiles, Logs) and the Movies cache folder. If you see `Failed to initialize all Library folders`, free disk space, then quit and reopen **Marker Data**.
+On first launch, **Marker Data** creates its Application Support folders (preferences, Configurations, Database Profiles, Logs) and the Movies cache folder. If you see `Failed to initialise all Library folders`, free disk space, then quit and reopen **Marker Data**.
 
 If the alert persists, contact support with a description of your macOS version and install location.
 

@@ -14,7 +14,7 @@ Marker Data allows users to extract, convert & create databases from Final Cut P
 /// caption
 ///
 
-The avant-garde Marker extraction application crafted for [Final Cut Pro](https://www.apple.com/final-cut-pro/). It allows users to extract, convert and create databases from Final Cut Pro’s Marker metadata effortlessly.
+The avant-garde marker extraction application crafted for [Final Cut Pro](https://www.apple.com/final-cut-pro/). It allows users to extract, convert and create databases from Final Cut Pro’s Marker metadata effortlessly.
 
 ## Core Features
 

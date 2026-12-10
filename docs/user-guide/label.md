@@ -44,13 +44,13 @@ Size is set to `30` by <span class="md-badge">Default</span>.
 !!! info "Info"
     One has the ability to set a lower size to facilitate the inclusion of more overlays.
 
-### Color & Opacity
+### Colour & Opacity
 
 ![](/assets/md-label-settings_01.gif)
 /// caption
 ///
 
-One may activate the colour pop-over by clicking on the Color Well, or alternatively, access macOS's colour picker button for more extensive customisation of the Typeface colour. The <span class="md-badge">Default</span> colour is set to `White`.
+One may activate the colour pop-over by clicking on the Colour Well, or alternatively, access macOS's colour picker button for more extensive customisation of the Typeface colour. The <span class="md-badge">Default</span> colour is set to `White`.
 
 Utilise the slider to establish the desired opacity value, with the <span class="md-badge">Default</span> opacity pre-set to `100`.
 
@@ -60,12 +60,12 @@ Utilise the slider to establish the desired opacity value, with the <span class=
 
 By <span class="md-badge">Default</span>, the Size is configured to `Auto`. To augment the dimensions, modify the value to `1` or a higher numerical input.
 
-### Color
+### Colour
 
-One may activate the colour pop-over by clicking on the Color Well, or alternatively, access macOS's colour picker button for more extensive customisation of the Stroke colour. The <span class="md-badge">Default</span> colour is set to `Black`.
+One may activate the colour pop-over by clicking on the Colour Well, or alternatively, access macOS's colour picker button for more extensive customisation of the Stroke colour. The <span class="md-badge">Default</span> colour is set to `Black`.
 
 !!! info "Info"
-    The activation of Stroke Size enhances legibility, particularly in the context of vividly colored images or conversely.
+    The activation of Stroke Size enhances legibility, particularly in the context of vividly coloured images or conversely.
 
 ## Alignment
 
@@ -108,7 +108,7 @@ You can utilise the Search function to find your desired Overlays.
 
 ### Available & Selected Overlays
 
-In the section labeled `Available Overlays`, select the desired Overlays by clicking on them to designate them as `Selected Overlays`. The sequence in which the Overlays are chosen dictates the order in which they will be employed for burn-in purposes. To reset the `Selected Overlays` section, click the `Trash` icon.
+In the section labelled `Available Overlays`, select the desired Overlays by clicking on them to designate them as `Selected Overlays`. The sequence in which the Overlays are chosen dictates the order in which they will be employed for burn-in purposes. To reset the `Selected Overlays` section, click the `Trash` icon.
 
 ![](/assets/md-label-overlays-settings-search-selected.gif)
 /// caption

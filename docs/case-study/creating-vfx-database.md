@@ -39,7 +39,7 @@ Excerpts from Josh Beal’s Video
 
 ### Sending & Managing VFX Data Set to a Database Application
 
-Josh Beal employs Airtable as the cornerstone for his dataset management. Undoubtedly, Airtable stands as a potent cloud-based database application, boasting a plethora of attributes ranging from automations, scripting, and extensions to robust features for report generation and collaborative efforts. However, it is essential to note that users may incur a considerable expense, particularly with regard to collaborative expansion and the acquisition of additional user licenses, as detailed in the pricing structure [here](https://www.airtable.com/pricing). Furthermore, certain advanced database views and features are restricted to higher-tier paywall access. Consequently, exploring alternative database platforms becomes an advisable consideration for the discerning end user.
+Josh Beal employs Airtable as the cornerstone for his dataset management. Undoubtedly, Airtable stands as a potent cloud-based database application, boasting a plethora of attributes ranging from automations, scripting, and extensions to robust features for report generation and collaborative efforts. However, it is essential to note that users may incur a considerable expense, particularly with regard to collaborative expansion and the acquisition of additional user licences, as detailed in the pricing structure [here](https://www.airtable.com/pricing). Furthermore, certain advanced database views and features are restricted to higher-tier paywall access. Consequently, exploring alternative database platforms becomes an advisable consideration for the discerning end user.
 
 ![](/assets/jb-airtable_database.gif)
 /// caption
