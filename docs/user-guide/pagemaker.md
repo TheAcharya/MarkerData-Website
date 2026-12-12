@@ -72,10 +72,10 @@ Toggle between four status views using the buttons in the toolbar.
 
 Status Options.
 
-- **All Statuses** <span class="md-badge">Default</span>
-- **Done**
-- **In Progress**
-- **Not Started**
+- `All Statuses` <span class="md-badge">Default</span>
+- `Done`
+- `In Progress`
+- `Not Started`
 
 ![](/assets/md-pagemaker-03.gif)
 /// caption
@@ -94,10 +94,10 @@ Active type filters appears as a pill tag inside search field. Click the `×` ic
 
 Status Options.
 
-- **Standard**
-- **To Do**
-- **Chapter**
-- **Caption**
+- `Standard`
+- `To Do`
+- `Chapter`
+- `Caption`
 
 ![](/assets/md-pagemaker-04.gif)
 /// caption
@@ -112,11 +112,11 @@ Customise your viewing experience by adjusting the gallery's column layout to ma
 
 Layout Options.
 
-- **1 Column**
-- **2 Columns** <span class="md-badge">Default</span>
-- **3 Columns**
-- **4 Columns**
-- **5 Columns**
+- `1 Column`
+- `2 Columns` <span class="md-badge">Default</span>
+- `3 Columns`
+- `4 Columns`
+- `5 Columns`
 
 ![](/assets/md-pagemaker-05.gif)
 /// caption
@@ -175,8 +175,8 @@ The checkbox selection system provides granular control over your exports, enabl
 
 Use the dedicated selection button for efficient management:
 
-- **Select All** will instantly selects all currently visible Markers. <span class="md-badge">Default</span>
-- **Deselect All** will clears all selections at once.
+- `Select All` will instantly selects all currently visible Markers. <span class="md-badge">Default</span>
+- `Deselect All` will clears all selections at once.
 
 ![](/assets/md-pagemaker-06.gif)
 /// caption
@@ -191,10 +191,10 @@ Click the `PDF Compression` button to reveal compression slider.
 
 Select your desired PDF Compression level.
 
-- **None**
-- **Low**
-- **Medium** <span class="md-badge">Default</span>
-- **High**
+- `None`
+- `Low`
+- `Medium` <span class="md-badge">Default</span>
+- `High`
 
 ![](/assets/md-pagemaker-08.gif)
 /// caption

@@ -34,7 +34,7 @@ Your browser does not support the video tag.
 
 <br>
 
-1. Click the `Extensions` button on the left side of the **Final Cut Pro**’s toolbar and select **Marker Data**'s Workflow Extension.
+1. Click the `Extensions` button on the left side of the Final Cut Pro’s toolbar and select **Marker Data**'s Workflow Extension.
 2. Drag your desired timeline to Workflow Extension's Extract Tab.
 3. **Marker Data** will launch to commence extraction and conversion.
 4. **Marker Data** will create `.txt` file with YouTube compatible chapters markers.

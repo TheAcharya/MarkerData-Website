@@ -81,14 +81,14 @@ Your browser does not support the video tag.
 
 <br>
 
-1. Click the `Extensions` button on the left side of **Final Cut Pro**’s toolbar.
+1. Click the `Extensions` button on the left side of Final Cut Pro’s toolbar.
 2. Select `Marker Toolbox` from the `Extensions` menu.
-3. Click `Settings` and ensure that your frame rate matches the timeline frame rate in **Final Cut Pro**.
+3. Click `Settings` and ensure that your frame rate matches the timeline frame rate in Final Cut Pro.
 4. Ensure you have clicked `Copied` from DeepSeek’s code block.
 5. In `Marker Toolbox`, click `Paste`, then click `Process Comments Locally`. Adjust any Marker's timecode if needed.
 6. Click the `Green` button to drag and drop the `Compound Clip` into your timeline.
 7. Make sure the `Compound Clip` is aligned with the start of the timeline.
-8. From **Final Cut Pro**’s Share menu, select either `Marker Data Source` or `Marker Data H.264`
+8. From Final Cut Pro’s Share menu, select either `Marker Data Source` or `Marker Data H.264`
 9. **Marker Data** will start to perform its task.
 10. Once the export is complete, save the file to your desired location.
 
@@ -141,14 +141,14 @@ Your browser does not support the video tag.
 
 <br>
 
-1. Click the `Extensions` button on the left side of **Final Cut Pro**’s toolbar.
+1. Click the `Extensions` button on the left side of Final Cut Pro’s toolbar.
 2. Select `Marker Toolbox` from the `Extensions` menu.
-3. Click `Settings` and ensure that your frame rate matches the timeline frame rate in **Final Cut Pro**.
+3. Click `Settings` and ensure that your frame rate matches the timeline frame rate in Final Cut Pro.
 4. Ensure you have clicked `Copied` from DeepSeek’s code block.
 5. In `Marker Toolbox`, click `Paste`, then click `Process Comments Locally`. Adjust any Marker's timecode if needed.
 6. Click the `Green` button to drag and drop the `Compound Clip` into your timeline.
 7. Make sure the `Compound Clip` is aligned with the start of the timeline.
-8. From **Final Cut Pro**’s Share menu, select either `Marker Data Source` or `Marker Data H.264`
+8. From Final Cut Pro’s Share menu, select either `Marker Data Source` or `Marker Data H.264`
 9. **Marker Data** will start to perform its task.
 10. Once the export is complete, save the file to your desired location.
 

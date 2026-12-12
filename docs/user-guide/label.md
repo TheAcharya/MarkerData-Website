@@ -21,11 +21,11 @@ Label Settings
 
 Select your desired Typeface.
 
-- **Arial**
-- **Courier New**
-- **Helvetica**
-- **Menlo** <span class="md-badge">Default</span>
-- **Source Code Pro**
+- `Arial`
+- `Courier New`
+- `Helvetica`
+- `Menlo` <span class="md-badge">Default</span>
+- `Source Code Pro`
 
 ### Style
 
@@ -33,9 +33,9 @@ You have the option to choose your favoured Style when determining the Typeface 
 
 Select your desired Style.
 
-- **Regular** <span class="md-badge">Default</span>
-- **Italic**
-- **Bold**
+- `Regular` <span class="md-badge">Default</span>
+- `Italic`
+- `Bold`
 
 ### Size
 

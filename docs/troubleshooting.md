@@ -50,7 +50,7 @@ Right-click the folder control and choose `Clear Path` if you need to remove an 
 
 When an extraction or upload does not finish successfully, **Marker Data** may show messages such as `Failed to complete extraction` or `Failed to complete upload`.
 
-- Press `Show Error Details` on the alert, **or**
+- Press `Show Error Details` on the alert, or
 - Press `Show Error Details` in the progress area on Extract
 
 This opens the `Failed Tasks` window with the file path and the error message for each failure. Hover a truncated cell to see the full text. Use that message when searching this page or when contacting support.
@@ -153,12 +153,12 @@ If colour swatches do not appear:
 
 - Confirm `Enable Swatch` is turned on under [Image → Swatch](/user-guide/image/#swatch)
 - Confirm images were actually extracted (Share Destination; `Skip Image Generation` off)
-- Swatch embedding is **not** supported for the Excel extract profile
+- Swatch embedding is not supported for the Excel extract profile
 - When using GIF with Notion or Airtable profiles, palettes are written as separate `.jpg` files (for example alongside `Palette Filename` in the manifest), rather than merged onto the GIF itself
 
 ## My extract folders do not appear in Queue
 
-[Queue](/user-guide/queue) lists folders that contain an `extract_info.json` file. That sidecar is written for **Notion** and **Airtable** extract profiles (including the No Upload variants).
+[Queue](/user-guide/queue) lists folders that contain an `extract_info.json` file. That sidecar is written for Notion and Airtable extract profiles (including the No Upload variants).
 
 Pure CSV, TSV, Excel, MIDI, Markdown, and similar extract-only profiles do not appear in Queue. Use a Notion or Airtable profile when you intend to upload later from Queue.
 
@@ -202,7 +202,7 @@ If you encounter issues uploading to your Notion Database, please follow these s
 
 If you observe error messages such as `HTTPError: 401 Client Error: Unauthorized for url` or `Invalid Notion token`, it is likely that either your Notion Database URL is incorrect or your Notion Integration Token is incorrect. For detailed instructions on resolving these issues, please refer to the [Notion Prerequisite](/databases/notion-prerequisite) documentation.
 
-Confirm that the Notion integration is connected to the destination database (Connections), and that the key column used for merging (typically `Marker ID`, or your renamed title column) exists as a **Title** property.
+Confirm that the Notion integration is connected to the destination database (Connections), and that the key column used for merging (typically `Marker ID`, or your renamed title column) exists as a `Title` property.
 
 ### Airtable
 
@@ -232,9 +232,9 @@ Large GIFs, high-resolution stills, or very large Data Sets may therefore fail o
 
 By default, **Marker Data** uses `Marker ID` as the key column. If you rename the key column in your Notion or Airtable database, the value entered under `Rename Key Column` in the Database Profile must match that column’s name exactly.
 
-Do **not** enter `Marker ID` into the Rename Key Column field — that name is reserved for the default key and cannot be used there.
+Do not enter `Marker ID` into the Rename Key Column field — that name is reserved for the default key and cannot be used there.
 
-For Notion, the key column must be a **Title** property. A mismatch between the profile and the live database schema commonly causes merge or upload failures. See also [Databases › Creating Notion Database Profile](/user-guide/databases/#creating-notion-database-profile) and [Databases › Creating Airtable Database Profile](/user-guide/databases/#creating-airtable-database-profile).
+For Notion, the key column must be a `Title` property. A mismatch between the profile and the live database schema commonly causes merge or upload failures. See also [Databases › Creating Notion Database Profile](/user-guide/databases/#creating-notion-database-profile) and [Databases › Creating Airtable Database Profile](/user-guide/databases/#creating-airtable-database-profile).
 
 ## Dropbox authorisation in Terminal does not complete
 
@@ -245,7 +245,7 @@ When creating or refreshing an Airtable Database Profile, **Marker Data** launch
 3. When Terminal displays the authorisation URL, open it, click `Allow`, copy the authorisation code, paste it into Terminal, and press Enter.
 4. Wait until `Done` appears, then return to **Marker Data** — the profile should show `Dropbox configured`.
 
-If authorisation was interrupted, or if you later changed Dropbox app scopes, recreate the refresh token from the Airtable Database Profile sheet. macOS may also prompt for permission to control Terminal — allow this under System Settings → Privacy & Security when asked.
+If authorisation was interrupted, or if you later changed Dropbox app scopes, recreate the refresh token from the Airtable Database Profile sheet. macOS may also prompt for permission to control Terminal — allow this under `System Settings` → `Privacy & Security` when asked.
 
 See also [Databases › Creating Airtable Database Profile](/user-guide/databases/#creating-airtable-database-profile).
 
@@ -289,28 +289,28 @@ See also [Configurations](/user-guide/configurations).
 
 ## Notifications do not appear
 
-Under General → Notifications:
+Under `General` → `Notifications`:
 
 1. Confirm `Notification Frequency` is not set to `Never`.
-2. Allow notifications for **Marker Data** in macOS System Settings → Notifications.
+2. Allow notifications for **Marker Data** in macOS `System Settings` → `Notifications`.
 3. When **Marker Data** is the frontmost application, banners may be less obvious — check Notification Centre.
 
 ## Dock progress ring does not show
 
-Enable `Show Progress on Dock Icon` under General → Notifications. Progress appears only while an extraction or upload is running.
+Enable `Show Progress on Dock Icon` under `General` → `Notifications`. Progress appears only while an extraction or upload is running.
 
 ## Clean Cache — when should I use it?
 
 `File` → `Show Cache` reveals the temporary staging folder under `Movies/Marker Data Cache`. `File` → `Clean Cache` (++cmd+k++) empties that folder only.
 
-Use Clean Cache if temporary files have accumulated after many Final Cut Pro drops, Workflow Extension handoffs, or Share Destination exports. It does **not** delete preferences, Configurations, Database Profiles, Logs, or your Export Destination.
+Use Clean Cache if temporary files have accumulated after many Final Cut Pro drops, Workflow Extension handoffs, or Share Destination exports. It does not delete preferences, Configurations, Database Profiles, Logs, or your Export Destination.
 
 !!! info "Info"
     Cache files may be named like `FCP Drop-…` or `WorkflowExtensionExport.fcpxml`. Your extract folders under Export Destination still use the project or timeline name — not the temporary cache filename.
 
 ## Pagemaker will not open or will not load my Data Set
 
-Open **Pagemaker** via `File` → `Open Pagemaker` (++cmd+p++), or use the `Open Pagemaker` button after a Notion or Airtable extraction completes.
+Open Pagemaker via `File` → `Open Pagemaker` (++cmd+p++), or use the `Open Pagemaker` button after a Notion or Airtable extraction completes.
 
 Pagemaker expects a Notion or Airtable extract folder containing the JSON manifest and related media. Drag that folder onto the Pagemaker drop zone, or choose the folder with ++cmd+o++. CSV- or Excel-only extracts are not suitable for Pagemaker.
 

@@ -25,17 +25,17 @@ Selecting Naming Mode
 
 Select your desired Naming Mode.
 
-- **Timeline and Timecode** <span class="md-badge">Default</span>
-- **Name**
-- **Notes**
+- `Timeline and Timecode` <span class="md-badge">Default</span>
+- `Name`
+- `Notes`
 
 ### Marker Source
 
 Select your desired Marker Source.
 
-- **Marker** <span class="md-badge">Default</span>
-- **Marker and Captions**
-- **Caption**
+- `Marker` <span class="md-badge">Default</span>
+- `Marker and Captions`
+- `Caption`
 
 !!! warning "Warning"
     An error occurs during the extraction process when the `Naming Mode` is configured to `Notes`. This setting is incompatible with the `Marker Source` option when it is set to either `Marker and Captions` or `Captions`.
@@ -46,9 +46,9 @@ By <span class="md-badge">Default</span>, the **Marker Data** application undert
 
 Select your desired Image Format.
 
-- **PNG** <span class="md-badge">Default</span>
-- **JPG**
-- **GIF**
+- `PNG` <span class="md-badge">Default</span>
+- `JPG`
+- `GIF`
 
 !!! info "Info"
     The selection of the `GIF` format may result in a substantial increase in the file size of the exported images.
@@ -198,10 +198,10 @@ Select your desired Swatch Algorithm.
 
 Select your desired Accuracy.
 
-- **Low**
-- **Fair**
-- **High** <span class="md-badge">Default</span>
-- **Best**
+- `Low`
+- `Fair`
+- `High` <span class="md-badge">Default</span>
+- `Best`
 
 Adjusting the Accuracy setting impacts the swatch analysis during image extraction. Selecting `Low` accelerates the analysis process, albeit at the cost of precision. Conversely, opting for `Best` ensures a higher degree of accuracy, though this choice extends the processing time required for image extraction.
 

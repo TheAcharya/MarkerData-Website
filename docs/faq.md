@@ -51,7 +51,7 @@ Employing a WYSIWYG methodology, Marker Data adopts an automated process wherein
 
 ## To what extent does Marker Data supersede the functionality of FCPXImageExporter?
 
-**FCPXImageExporter** singularly focuses on the extraction of static images from source clips delineated by markers. This process, however, intentionally overlooks any post-effects and titles applied at both the timeline and individual clip levels.
+FCPXImageExporter singularly focuses on the extraction of static images from source clips delineated by markers. This process, however, intentionally overlooks any post-effects and titles applied at both the timeline and individual clip levels.
 
 In contrast, **Marker Data** adopts a comprehensive strategy by harnessing the output of the rendered timeline, alongside its associated FCPXML, to generate thumbnails encompassing both stills and GIFs. Additionally, the utilisation of a `.csv`, `.tsv` or `.json` format contributes to the creation of an all-encompassing Data Set.
 
@@ -100,15 +100,15 @@ Every project is different. But you can utilise this basic example.
 XYZ701_150_010 - COOPER APPEARS NEAR PLANET SATURN
 ```
 
-- **XYZ** is a 2-6 character code for the show or movie name
-- **701** is a 3 digit episode number. For a standalone movie that is not episodic, any three digit number will suffice
-- **150** is the scene number
-- **010** is the shot number for the specific VFX shot within the scene
-- **COOPER APPEARS NEAR PLANET SATURN** is the descriptive name of the shot
+- XYZ is a 2-6 character code for the show or movie name
+- `701` is a 3 digit episode number. For a standalone movie that is not episodic, any three digit number will suffice
+- `150` is the scene number
+- `010` is the shot number for the specific VFX shot within the scene
+- `COOPER APPEARS NEAR PLANET SATURN` is the descriptive name of the shot
 
 ## To what extent does the compatibility of Marker Data with DaVinci Resolve, given its support for FCPXML?
 
-Regrettably, despite the capacity to import and export FCPXMLs within **DaVinci Resolve**, the compatibility of Marker metadata is not integrated into the FCPXML format.
+Regrettably, despite the capacity to import and export FCPXMLs within DaVinci Resolve, the compatibility of Marker metadata is not integrated into the FCPXML format.
 
 ## Could other database platforms be supported in the foreseeable future?
 

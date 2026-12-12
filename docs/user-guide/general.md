@@ -22,9 +22,9 @@ The Folder Format feature allows you the capability to designate a folder naming
 
 Select your desired Folder Format.
 
-- **Short**
-- **Medium** <span class="md-badge">Default</span>
-- **Long**
+- `Short`
+- `Medium` <span class="md-badge">Default</span>
+- `Long`
 
 !!! info "Info"
     Short
@@ -48,16 +48,16 @@ Extraction Profiles
 Select your desired Extraction Profile.
 
 - Extract Only (No Upload)
-	- **CSV** <span class="md-badge">Default</span>
-	- **TSV**
-	- **Excel**
-	- **MIDI**
-	- **Markdown List**
-	- **SubRip Subtitle**
-	- **YouTube Chapters**
-	- **Compressor Chapters**
-	- **Notion (No Upload)**
-	- **Airtable (No Upload)**
+	- `CSV` <span class="md-badge">Default</span>
+	- `TSV`
+	- `Excel`
+	- `MIDI`
+	- `Markdown List`
+	- `SubRip Subtitle`
+	- `YouTube Chapters`
+	- `Compressor Chapters`
+	- `Notion (No Upload)`
+	- `Airtable (No Upload)`
 - Database Profiles (Upload)
 	- When you create a [Database Profile](/user-guide/databases), it will be listed here.
 
@@ -68,7 +68,7 @@ Select your desired Extraction Profile.
 Final Cut Pro's Time Display
 ///
 
-**Final Cut Pro** allows the you to view timecode at the subframe level.
+Final Cut Pro allows the you to view timecode at the subframe level.
 
 !!! info "Info"
     A subframe has 1/80 the duration of a video frame and is a more precise unit of reference when viewing or editing audio waveforms that are zoomed in to the sample level.
@@ -167,9 +167,9 @@ Pressing `Disable All` will uncheck all roles selection.
 
 Select your desired Notification Frequency.
 
-- **Never**
-- **Only on Completion** <span class="md-badge">Default</span>
-- **All Steps**
+- `Never`
+- `Only on Completion` <span class="md-badge">Default</span>
+- `All Steps`
 
 ### Show Progress on Dock Icon
 

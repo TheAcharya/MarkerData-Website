@@ -8,7 +8,7 @@ icon: octicons/key-24
 ## Obtain your Personal Access Token
 
 1. Login to your [Airtable](https://airtable.com/login) account via a web browser.
-2. Go to [Personal access token](https://airtable.com/create/tokens), click the **Create new token** button to create a new personal access token.
+2. Go to [Personal access token](https://airtable.com/create/tokens), click the `Create new token` button to create a new personal access token.
 3. Give your token a unique name. This name will be visible in record revision history.
 4. Add the following scopes to grant to your token. This controls what API endpoints the token will be able to use.
 
@@ -17,7 +17,7 @@ icon: octicons/key-24
 Scopes
 ///
 
-5. Click **add a base** to grant the token access to a base or workspace.
+5. Click add a base to grant the token access to a base or workspace.
 !!! info "Info"
     You can grant access to any combination and number of bases and workspaces. You can also grant access to all workspaces and bases under your account. Keep in mind that the token will only be able to read and write data within the bases and workspaces that have been assigned to it.
 
@@ -44,6 +44,6 @@ Airtable URL Reference
 ///
 
 !!! info "Info"
-    We only require **Base ID** and **Table ID** for **Marker Data**.
+    We only require `Base ID` and `Table ID` for **Marker Data**.
 
 To know more about attachments and obtaining your Dropbox's App key, please read [Dropbox Prerequisite](/databases/dropbox-prerequisite/).
