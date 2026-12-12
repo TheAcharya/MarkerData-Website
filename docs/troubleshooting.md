@@ -111,7 +111,7 @@ If the upload appears to complete, yet images or attachments are absent in the d
 - Confirm you did not extract via the Workflow Extension alone when you expected stills — use the [Share Destination](/user-guide/share-destination) for image extraction
 - Confirm `Skip Image Generation` is disabled under [Image](/user-guide/image) settings
 - Confirm you selected a Notion or Airtable upload profile (not solely a No Upload or extract-only profile) when you intended an immediate upload
-- For Airtable, confirm Dropbox authorisation completed successfully and that attachment columns such as `Attachments` and `Palette Attachments` exist in your table — see [Dropbox Prerequisite](/databases/dropbox-prerequisite) and [Creating Airtable Database Profile](/user-guide/databases/#creating-airtable-database-profile)
+- For Airtable, confirm Dropbox authorisation completed successfully and that attachment columns such as `Attachments` and `Palette Attachments` exist in your table — see also [Dropbox Prerequisite](/databases/dropbox-prerequisite) and [Databases › Creating Airtable Database Profile](/user-guide/databases/#creating-airtable-database-profile)
 
 Review the most recent entries in `csv2notion-neo_log.txt` or `airlift_log.txt` via `Help` → `Open Logs`.
 
@@ -234,7 +234,7 @@ By default, **Marker Data** uses `Marker ID` as the key column. If you rename th
 
 Do **not** enter `Marker ID` into the Rename Key Column field — that name is reserved for the default key and cannot be used there.
 
-For Notion, the key column must be a **Title** property. A mismatch between the profile and the live database schema commonly causes merge or upload failures. See [Creating Notion Database Profile](/user-guide/databases/#creating-notion-database-profile) and [Creating Airtable Database Profile](/user-guide/databases/#creating-airtable-database-profile).
+For Notion, the key column must be a **Title** property. A mismatch between the profile and the live database schema commonly causes merge or upload failures. See also [Databases › Creating Notion Database Profile](/user-guide/databases/#creating-notion-database-profile) and [Databases › Creating Airtable Database Profile](/user-guide/databases/#creating-airtable-database-profile).
 
 ## Dropbox authorisation in Terminal does not complete
 
@@ -247,7 +247,7 @@ When creating or refreshing an Airtable Database Profile, **Marker Data** launch
 
 If authorisation was interrupted, or if you later changed Dropbox app scopes, recreate the refresh token from the Airtable Database Profile sheet. macOS may also prompt for permission to control Terminal — allow this under System Settings → Privacy & Security when asked.
 
-See [Creating Airtable Database Profile](/user-guide/databases/#creating-airtable-database-profile).
+See also [Databases › Creating Airtable Database Profile](/user-guide/databases/#creating-airtable-database-profile).
 
 ## Final Cut Pro crashes during extraction when the timeline includes Metaburner’s Title
 
@@ -285,7 +285,7 @@ Named configurations must be unique. If a configuration with the same name alrea
 
 Choose a different name. The built-in `Default` configuration cannot be saved as a named file, renamed, or deleted.
 
-See [Configurations](/user-guide/configurations).
+See also [Configurations](/user-guide/configurations).
 
 ## Notifications do not appear
 
@@ -314,7 +314,7 @@ Open **Pagemaker** via `File` → `Open Pagemaker` (++cmd+p++), or use the `Open
 
 Pagemaker expects a Notion or Airtable extract folder containing the JSON manifest and related media. Drag that folder onto the Pagemaker drop zone, or choose the folder with ++cmd+o++. CSV- or Excel-only extracts are not suitable for Pagemaker.
 
-An internet connection is required to load the Pagemaker interface; Data Set processing remains local. See [Pagemaker](/user-guide/pagemaker) and [Creating PDF](/in-action/creating-pdf).
+An internet connection is required to load the Pagemaker interface; Data Set processing remains local. See also [Pagemaker](/user-guide/pagemaker) and [Creating PDF](/in-action/creating-pdf).
 
 ## Library folders failed to initialise
 
