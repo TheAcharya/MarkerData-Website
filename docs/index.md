@@ -18,19 +18,19 @@ The avant-garde marker extraction application crafted for [Final Cut Pro](https:
 
 ## Core Features
 
-- Functionality allowing batch extraction and rendering of stills or animated GIFs based on each Marker's timecode.
-- Automatically analyse and embed colour swatches from extracted images for shot reference.
-- Integrates with Final Cut Pro, boasting a native Share Destination & Workflow Extension.
-- Precise extraction of Markers, ensuring an accurate representation of metadata.
-- Native integration with renowned databases such as [Notion](https://www.notion.com) and [Airtable](https://www.airtable.com).
-- Effortlessly synchronise Final Cut Pro's Marker metadata to cloud databases with a single click.
-- Versatile features for batch burning-in labels, embedding comprehensive metadata of each Marker onto stills or animated GIFs.
-- Comprehensive timeline functionality, encompassing support for timelines such as Projects and Compound Clips.
-- Allows the creation of multiple configurations tailored to diverse project requirements.
-- Harnesses the potential to utilise Captions as Markers, adding a layer of flexibility.
-- Convert Markers into shareable, professional PDFs via Pagemaker.
-- Written in Apple Swift language and SwiftUI framework.
-- Application is Notarised by Apple.
+- Functionality allowing batch extraction and rendering of stills or animated GIFs based on each Marker's timecode
+- Automatically analyse and embed colour swatches from extracted images for shot reference
+- Integrates with Final Cut Pro, boasting a native Share Destination & Workflow Extension
+- Precise extraction of Markers, ensuring an accurate representation of metadata
+- Native integration with renowned databases such as [Notion](https://www.notion.com) and [Airtable](https://www.airtable.com)
+- Effortlessly synchronise Final Cut Pro's Marker metadata to cloud databases with a single click
+- Versatile features for batch burning-in labels, embedding comprehensive metadata of each Marker onto stills or animated GIFs
+- Comprehensive timeline functionality, encompassing support for timelines such as Projects and Compound Clips
+- Allows the creation of multiple configurations tailored to diverse project requirements
+- Harnesses the potential to utilise Captions as Markers, adding a layer of flexibility
+- Convert Markers into shareable, professional PDFs via Pagemaker
+- Written in Apple Swift language and SwiftUI framework
+- Application is Notarised by Apple
 
 ## Available Extract Profiles
 
