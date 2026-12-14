@@ -15,7 +15,7 @@ Feel free to reach out directly [here](https://tech.theacharya.co).
 
 ## YouTube
 
-- [Jesus from motionfx.es talks about creating YouTube Chapters Markers using Marker Data (30th January 2025)](https://www.youtube.com/watch?v=7YNVUjlDhMo)
+- [Jesus from motionfx.es shares about Marker Data (30th January 2025)](https://www.youtube.com/watch?v=7YNVUjlDhMo)
 
 ## Featured
 
