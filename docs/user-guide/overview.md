@@ -36,7 +36,7 @@ Marker Data's DMG
 
 ## Onboarding
 
-It is imperative to review Marker Data’s Onboarding information and instructions to familiarise yourself with its key features and perform necessary initial steps before using the application.
+It is imperative to review **Marker Data**’s Onboarding information and instructions to familiarise yourself with its key features and perform necessary initial steps before using the application.
 
 ![](/assets/md-onboarding.gif)
 /// caption
