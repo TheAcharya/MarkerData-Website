@@ -400,6 +400,10 @@
   .the-acharya-app-switcher {
     bottom: calc(1.6rem + 1.9rem + 0.35rem);
   }
+  /* Hero landing: no TOC chip, so don’t lift the FAB into the CTA row */
+  body:has(.rp-hero) .the-acharya-app-switcher {
+    bottom: max(1.2rem, env(safe-area-inset-bottom, 0px));
+  }
 }
 
 /* --------------------------------------------------------------------------
@@ -480,8 +484,12 @@ body:has(.rp-hero) .md-sidebar--secondary {
   width: min(36rem, 100%);
   margin: 0;
   margin-right: auto;
-  padding: 0 clamp(1.2rem, 5vw, 3.5rem) 3.5rem;
+  padding: 0 clamp(1.2rem, 5vw, 3.5rem) max(3.5rem, calc(1.5rem + env(safe-area-inset-bottom, 0px)));
   text-align: left;
+}
+/* Hero has no “On this page” control — keep FAB at the true bottom corner */
+body:has(.rp-hero) .the-acharya-app-switcher {
+  bottom: max(1.2rem, env(safe-area-inset-bottom, 0px));
 }
 @media screen and (max-width: 64em) {
   .rp-hero__visual {
@@ -525,6 +533,12 @@ body:has(.rp-hero) .md-sidebar--secondary {
   justify-content: flex-start;
   gap: 0.75rem;
   margin-top: 1.5rem;
+}
+@media screen and (max-width: 45em) {
+  .rp-hero__actions {
+    /* Clear the Acharya FAB so Learn more is not covered */
+    padding-right: 3.25rem;
+  }
 }
 .rp-hero .md-button {
   color: #f7f7f8;
