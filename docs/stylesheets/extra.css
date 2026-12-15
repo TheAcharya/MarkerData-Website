@@ -533,6 +533,14 @@ body:has(.rp-hero) .the-acharya-app-switcher {
 [data-md-color-scheme="default"] .rp-hero__lede {
   color: rgba(26, 28, 40, 0.72);
 }
+/* Spacing only — don’t raise specificity on font-size (md-typeset h1 would jump) */
+.rp-hero__inner.md-typeset h1.rp-hero__title {
+  margin-bottom: 0.55rem;
+}
+.rp-hero__inner.md-typeset p.rp-hero__lede {
+  margin-top: 0;
+  margin-bottom: 0;
+}
 .rp-hero__actions {
   display: flex;
   flex-wrap: wrap;
