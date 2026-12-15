@@ -88,7 +88,7 @@ In Final Cut Pro, the `Extensions` button on the left side of the toolbar appear
 
 1. Confirm **Marker Data** is in `/Applications` and has been launched at least once.
 2. Quit and reopen Final Cut Pro.
-3. Confirm you are using a supported Final Cut Pro release (see the [Welcome](https://markerdata.theacharya.co/) page for system requirements).
+3. Confirm you are using a supported Final Cut Pro release (see the [Welcome](https://markerdata.theacharya.co/welcome/) page for system requirements).
 
 See also [Install Location Warning](#install-location-warning) and the [Workflow Extension](/user-guide/workflow-extension) documentation.
 
