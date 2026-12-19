@@ -5,7 +5,7 @@ icon: octicons/server-24
 
 # Database Settings
 
-![](/assets/md-database-settings.png)
+![Database Settings](/assets/md-database-settings.png)
 /// caption
 Database Settings
 ///
@@ -15,7 +15,7 @@ Database Settings
 
 ## Creating Notion Database Profile
 
-![](/assets/md-database-settings_01.png)
+![Create Notion Profile](/assets/md-database-settings_01.png)
 /// caption
 Create Notion Profile
 ///
@@ -61,7 +61,7 @@ Create Notion Profile
 
 ## Creating Airtable Database Profile
 
-![](/assets/md-database-settings_02.png)
+![Create Airtable Profile](/assets/md-database-settings_02.png)
 /// caption
 Create Airtable Profile
 ///

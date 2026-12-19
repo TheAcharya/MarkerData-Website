@@ -5,7 +5,7 @@ icon: octicons/project-symlink-24
 
 # Workflow Extension
 
-![](/assets/md-workflow-extension-extract.png)
+![Workflow Extension - Extract](/assets/md-workflow-extension-extract.png)
 /// caption
 Workflow Extension - Extract
 ///
@@ -14,7 +14,7 @@ Workflow Extension - Extract
 
 **Marker Data** has its own Workflow Extension. Click the `Extensions` button on the left side of the Final Cut Pro’s toolbar. 
 
-![](/assets/fcp-extensions-button.png)
+![Final Cut Pro's Extensions Button](/assets/fcp-extensions-button.png)
 /// caption
 Final Cut Pro's Extensions Button
 ///
@@ -29,7 +29,7 @@ Initiate the extraction process by dragging your desired  `Timeline` from your F
 
 ## Roles
 
-![](/assets/md-workflow-extension-roles.png)
+![Workflow Extension - Roles](/assets/md-workflow-extension-roles.png)
 /// caption
 Workflow Extension - Roles
 ///

@@ -31,7 +31,7 @@ social:
 !!! info "Info"
     It is presumed that you have acquired and inputted your [Notion Integration Token](/databases/notion-prerequisite#obtain-your-integration-token).
 
-![](/assets/md-send-to-notion-01.png)
+![Notion Integration Token](/assets/md-send-to-notion-01.png)
 /// caption
 Notion Integration Token
 ///
@@ -40,7 +40,7 @@ Notion Integration Token
 
 ## Configuration Setup
 
-![](/assets/md-send-to-notion-02.gif)
+![Configuration Setup](/assets/md-send-to-notion-02.gif)
 /// caption
 Configuration Setup
 ///

@@ -113,52 +113,52 @@ The avant-garde marker extraction application crafted for [Final Cut Pro](https:
 
 ## Screenshot
 
-![](/assets/md-main-share.png)
+![Main Extract Window](/assets/md-main-share.png)
 /// caption
 Main Extract Window
 ///
 
-![](/assets/md-queue.png)
+![Queue Window](/assets/md-queue.png)
 /// caption
 Queue Window
 ///
 
-![](/assets/md-general-settings.png)
+![General Settings](/assets/md-general-settings.png)
 /// caption
 General Settings
 ///
 
-![](/assets/md-image-settings.png)
+![Image Settings - Extraction](/assets/md-image-settings.png)
 /// caption
 Image Settings - Extraction
 ///
 
-![](/assets/md-image-settings-swatch.png)
+![Image Settings - Swatch](/assets/md-image-settings-swatch.png)
 /// caption
 Image Settings - Swatch
 ///
 
-![](/assets/md-label-settings.png)
+![Label - Appearance Settings](/assets/md-label-settings.png)
 /// caption
 Label - Appearance Settings
 ///
 
-![](/assets/md-label-overlays-settings.png)
+![Label - Overlays Settings](/assets/md-label-overlays-settings.png)
 /// caption
 Label - Overlays Settings
 ///
 
-![](/assets/md-configuration-settings.png)
+![Configuration Settings](/assets/md-configuration-settings.png)
 /// caption
 Configuration Settings
 ///
 
-![](/assets/md-database-settings.png)
+![Database Settings](/assets/md-database-settings.png)
 /// caption
 Database Settings
 ///
 
-![](/assets/md-pagemaker.png)
+![Pagemaker](/assets/md-pagemaker.png)
 /// caption
 Pagemaker
 ///

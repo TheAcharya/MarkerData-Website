@@ -5,7 +5,7 @@ icon: octicons/file-badge-24
 
 # Pagemaker
 
-![](/assets/md-pagemaker.png)
+![Pagemaker](/assets/md-pagemaker.png)
 /// caption
 Pagemaker
 ///

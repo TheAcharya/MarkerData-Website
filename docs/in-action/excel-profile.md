@@ -15,7 +15,7 @@ social:
 
 ## Configuration Setup
 
-![](/assets/md-send-to-excel-01.gif)
+![Create Configuration for Excel](/assets/md-send-to-excel-01.gif)
 /// caption
 Create Configuration for Excel
 ///

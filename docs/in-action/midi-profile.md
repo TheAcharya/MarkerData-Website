@@ -15,7 +15,7 @@ social:
 
 ## Configuration Setup
 
-![](/assets/md-send-to-midi-01.gif)
+![Create Configuration for MIDI](/assets/md-send-to-midi-01.gif)
 /// caption
 Create Configuration for MIDI
 ///

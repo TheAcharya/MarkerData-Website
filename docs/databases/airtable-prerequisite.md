@@ -12,7 +12,7 @@ icon: octicons/key-24
 3. Give your token a unique name. This name will be visible in record revision history.
 4. Add the following scopes to grant to your token. This controls what API endpoints the token will be able to use.
 
-![](/assets/airtable_scopes.png)
+![Scopes](/assets/airtable_scopes.png)
 /// caption
 Scopes
 ///
@@ -27,7 +27,7 @@ Scopes
 
 1. When you have a base open in a compatible web browser, you should see a URL in the address bar that looks similar to the example below.
 
-![](/assets/airtable_url.jpg)
+![Airtable URL](/assets/airtable_url.jpg)
 /// caption
 Airtable URL
 ///
@@ -38,7 +38,7 @@ In between each backslash, you will find a string that identifies the base, tabl
 - Table IDs begin with "tbl"
 - View IDs begin with "viw"
 
-![](/assets/airtable_url_reference.png)
+![Airtable URL Reference](/assets/airtable_url_reference.png)
 /// caption
 Airtable URL Reference
 ///
